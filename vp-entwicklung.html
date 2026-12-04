@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>VP-Entwicklung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap">
+<style>
+/* Stornofabrik CI wie die anderen Kaderschmiede-Decks: fast schwarz, ein Signature-Rot. Display Dharma Gothic E in Versalien, Fließtext Work Sans. */
+:root{
+  --black:#0A0A0A; --ink:#161616; --ink2:#1F1F1F; --rule:#2A2A2A;
+  --white:#FFFFFF; --bone:#F5F2EE; --fog:#BFBFBF; --fog2:#8A8A8A;
+  --red:#B71C1C; --redhot:#E04848;
+}
+body{font-family:'Work Sans',Arial,sans-serif;color:var(--white)}
+section{padding:128px;background:var(--ink);color:var(--white);display:flex;flex-direction:column;gap:40px}
+section.dunkel{background:var(--black);color:var(--white)}
+section.akzent{background:radial-gradient(ellipse at center,#B71C1C 0%,#7F1212 55%,#4A0A0A 85%,#0A0A0A 100%);color:var(--white)}
+h1,h2,h3{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:1px}
+h1{font-size:220px;line-height:.86}
+h2{font-size:130px;line-height:.9}
+h3{font-size:64px;line-height:.95}
+p{font-size:34px;line-height:1.35;margin:0}
+.eyebrow{font-size:26px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:var(--redhot)}
+.akzent .eyebrow{color:var(--bone)}
+.leise{color:var(--fog)}
+.unten{margin-top:auto}
+.akzent .unten{color:var(--bone)}
+.karte{background:var(--ink2);border-top:8px solid var(--red);padding:40px;display:flex;flex-direction:column;gap:18px}
+.karte h3{color:var(--white);font-size:76px}
+.karte p{color:var(--fog);font-size:30px;line-height:1.35}
+.karte .zitat{color:var(--bone);font-style:italic}
+.qrkarte{background:var(--ink2);border-top:8px solid var(--red);padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.qrweiss{background:var(--white);padding:10px}
+.qrkarte .qrtitel{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:56px;font-weight:700;line-height:.95;text-transform:uppercase;color:var(--white);text-align:center}
+.qrkarte .qrsub{font-size:24px;line-height:1.3;color:var(--fog);text-align:center}
+.fussnote{font-size:26px;color:var(--fog2)}
+.drei{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.zeitmarke{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:44px;color:var(--redhot);letter-spacing:1px}
+
+/* Titel */
+section.titel{justify-content:center}
+section.titel h1{font-size:250px}
+.titel .sub{font-size:44px;color:var(--bone);max-width:1300px}
+
+/* Erst ich, dann du */
+.ichdu{display:grid;grid-template-columns:1fr 1fr 340px;gap:40px;align-items:stretch}
+.ichdu .karte h3{font-size:96px}
+.qrplatz{background:var(--ink2);border:4px dashed var(--rule);display:flex;align-items:center;justify-content:center;width:250px;height:250px;color:var(--fog2);font-size:26px;text-align:center;padding:20px}
+
+/* Kategorien */
+.kat .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:110px;line-height:.85;color:var(--red)}
+.kat.k2{border-top-color:var(--bone);background:#2A1414}
+.kat .tag{font-size:24px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--bone)}
+.kat p.was{color:var(--bone);font-size:30px}
+
+/* Drei-Mal-Regel */
+.dreimal{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.dm{background:var(--ink2);padding:30px;display:flex;flex-direction:column;gap:12px;border-top:6px solid var(--rule)}
+.dm .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:90px;line-height:.85;color:var(--red)}
+.dm p{font-size:28px;color:var(--fog)}
+.dm.du{background:var(--red);border-top-color:var(--bone)}
+.dm.du .nr,.dm.du p{color:var(--white)}
+
+/* Liste mit Häkchen */
+.liste{display:flex;flex-direction:column;gap:22px}
+.liste p{font-size:40px;color:var(--bone);border-left:8px solid var(--red);padding-left:30px}
+.liste p b{color:var(--white)}
+
+/* Abschluss */
+.gross{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:170px;line-height:.88;text-transform:uppercase;margin:0}
+.drei.mitqr{grid-template-columns:1fr 1fr 1fr 320px;gap:32px}
+.mitqr .karte{padding:34px}
+.gross{max-width:1250px}
+
+</style>
+<link rel="stylesheet" href="engine.css?v=20261204d">
+</head>
+<body>
+<div id="viewport"><div id="stage" class="stage">
+<section id="titel" class="titel akzent">
+<p class="eyebrow">KADERSCHMIEDE · TAG 2 · 90 MINUTEN</p>
+<h1>VP-Entwicklung</h1>
+<p class="sub">Erst ich, dann du. Jeder geht mit einem fertigen Entwicklungsplan für mindestens einen Direkten raus.</p>
+<aside>Grundlage sind die Karten vom Dienstag: je Fokus-Direktem Name und die 3–5 Dinge, die ihm gerade fehlen. Jeder legt sie jetzt vor sich. Daniel Kuhlen war Dienstag in Gruppe 1 und hat keine Karte: Er wählt zu Beginn einen Direkten und startet direkt mit der Skill-Checkliste. Sascha und Alex helfen ihm beim Einstieg.</aside>
+</section>
+
+<section id="ichdu" class="dunkel">
+<p class="eyebrow">0–10 MIN · DAS PRINZIP</p>
+<h2>Erst ich, dann du</h2>
+<div class="ichdu">
+<div class="karte" data-step="1"><h3>Erst ich</h3><p>Ich mache den Plan für meine Direkten: Was kann er, was fehlt ihm, wann bringe ich es ihm bei.</p></div>
+<div class="karte" data-step="2"><h3>Dann du</h3><p>Mein Direkter macht genau dasselbe mit seinen Leuten. Erst dann wird daraus Struktur.</p></div>
+<div class="qrkarte" data-step="3"><div class="qrweiss"><img src="img/qr-vp-entwicklungsplan.png" alt="QR-Code zum VP-Entwicklungsplan" style="width:230px;height:230px;object-fit:contain"></div><p class="qrtitel">Entwicklungsplan</p><p class="qrsub">Video, Folien und Arbeitsbögen zum Speichern</p></div>
+</div>
+<p class="fussnote unten">Ziel: Diese Aufgabe nie wieder in deinem Kalender.</p>
+<aside>10 Minuten. „Erst ich“ und „Dann du“ erscheinen per Klick, danach der QR-Code. Er führt auf epicfinance.github.io/vp-entwicklungsplan: das Video aus dem Webinar-Bonus, die 10 Folien und die Arbeitsbögen A–D als PDF. Kurz die Logik: Dein Kalender ist fremdbestimmt durch dein Team. Mehr Einsatz von dir deckelt dein Wachstum. Der Kalender deiner Partner hat mehr Platz als deiner.</aside>
+</section>
+
+<section id="checkliste" class="dunkel">
+<p class="eyebrow">10–45 MIN · SKILL-CHECKLISTE</p>
+<h2>Drei Kategorien</h2>
+<div class="drei mitqr">
+<div class="karte kat" data-step="1"><p class="nr">1</p><p class="tag">Abhaken</p><p class="was">Kann er sicher und macht er.</p></div>
+<div class="karte kat k2" data-step="2"><p class="nr">2</p><p class="tag">Jetzt aufarbeiten</p><p class="was">3–5 Skills mit dem größten Hebel. Start: die Karte vom Dienstag.</p><p>Hebel für dich: Zeit im Kalender. Hebel für ihn: Eigenständigkeit, Bewusstsein, Engpass.</p></div>
+<div class="karte kat" data-step="3"><p class="nr">3</p><p class="tag">Kommt später</p><p class="was">Kann er nicht, hat aber Zeit.</p><p>Termin in 3 Monaten blocken, dann das gleiche Spiel nochmal.</p></div>
+<div class="qrkarte" data-step="4"><div class="qrplatz">QR-Code folgt</div><p class="qrtitel">Skill-Checkliste</p><p class="qrsub">Für alle ohne Cockpit-Zugang</p></div>
+</div>
+<div class="timer mini" data-total="2100"></div>
+<aside>35 Minuten Einzelarbeit. Kategorien und QR-Code per Klick, der nächste Klick startet den Countdown oben rechts. Wer Cockpit-Zugang hat, füllt die Skill-Checkliste dort aus, alle anderen über den QR-Code (Skill-Checkliste kommt noch). Kategorie 2 ist das Herzstück: höchstens fünf Punkte, sonst passiert nichts. Referenten gehen rum und prüfen: Liegen die Karten vom Dienstag auf dem Tisch?</aside>
+</section>
+
+<section id="termin" class="dunkel">
+<p class="eyebrow">45–65 MIN · TERMIN UND KALENDER</p>
+<h2>In seinen Kalender</h2>
+<div class="liste">
+<p data-step="1"><b>Termin mit dem VP</b> in den nächsten 1–2 Wochen eintragen. Dort: Stand der 3–5 Skills besprechen, prüfen, abnehmen. Für jeden Punkt ein Plan mit Deadline.</p>
+<p data-step="2"><b>Was steht in meinem Kalender, das in seinen gehört?</b> Einplanen nach der Drei-Mal-Regel:</p>
+</div>
+<div class="dreimal" data-step="2">
+<div class="dm"><p class="nr">1</p><p>Ich mache es, du schaust zu</p></div>
+<div class="dm"><p class="nr">2</p><p>Ich mache es, du schaust zu</p></div>
+<div class="dm"><p class="nr">3</p><p>Ich mache es, du schaust zu</p></div>
+<div class="dm du"><p class="nr">4</p><p>Ab jetzt machst du es selbst</p></div>
+</div>
+<div class="timer mini" data-total="1200"></div>
+<aside>20 Minuten. Erst der Termin, dann die Kalender-Frage, dann startet der Countdown oben rechts. Der Termin muss am Ende wirklich im Kalender stehen, nicht „mache ich nachher“. Täglich wiederkehrend? Zwei Wochen nebeneinander, dann wechseln. Selten? Ein Video aufnehmen.</aside>
+</section>
+
+<section id="danndu" class="dunkel">
+<p class="eyebrow">65–80 MIN · DANN DU</p>
+<h2>Wie macht dein Direkter dasselbe?</h2>
+<div class="drei">
+<div class="karte" data-step="1"><h3>Skill-Checkliste</h3><p>Er füllt sie für seine eigenen Leute aus. Gleiche drei Kategorien, gleiche Regel: höchstens fünf Punkte.</p></div>
+<div class="karte" data-step="2"><h3>RikBot</h3><p>Hilft ihm beim Ausfüllen und beim Plan, wenn du nicht daneben sitzt.</p></div>
+<div class="karte" data-step="3"><h3>Assistenz</h3><p>Die Termine gehen an die Assistenz. Du planst nicht für ihn, du sorgst dafür, dass es passiert.</p></div>
+</div>
+<div class="timer mini" data-total="900"></div>
+<aside>15 Minuten. Jeder schreibt auf, wann und wie er seinem Direkten das Vorgehen beibringt, und nutzt dafür selbst die Drei-Mal-Regel: einmal zusammen machen, dann er allein.</aside>
+</section>
+
+<section id="rollenspiel" class="dunkel">
+<p class="eyebrow">80–100 MIN · ROLLENSPIEL IN PAAREN</p>
+<h2>Das Gespräch mit dem VP</h2>
+<div class="zwei">
+<div class="karte"><h3>FK</h3><p>Vereinbart den Plan mit seinem echten Direkten: 3–5 Skills, wie er sie lernt, Termin zur Abnahme. Mit seinen Zielen abgleichen, nicht verordnen. Am Ende sein Go holen.</p></div>
+<div class="karte"><h3>VP</h3><p>Spielt den echten Direkten, so wie die FK ihn beschrieben hat. Darf fragen, zweifeln und Einwände bringen.</p></div>
+</div>
+<div class="timer unten" data-total="600" data-rounds="2"></div>
+<aside>Zwei Runden à 10 Minuten, nach der ersten Runde Rollen tauschen. Jeder Klick startet eine Runde. Coaches hören zu und geben Feedback: Hat die FK verordnet oder abgeglichen? Steht am Ende ein Datum?</aside>
+</section>
+
+<section id="abschluss" class="akzent">
+<p class="eyebrow">100–105 MIN · ABSCHLUSS</p>
+<p class="gross">Wann steht dein Termin mit dem VP?</p>
+<p class="sub unten" style="font-size:40px;color:var(--bone)">Datum laut sagen. Ohne Datum ist es kein Plan.</p>
+<aside>Jeder sagt reihum Name des Direkten und Datum des Termins. Wer noch keins hat, trägt es jetzt ein.</aside>
+</section>
+</div></div>
+<div id="hud"><a href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Agenda</a><span id="pos"></span><button id="bPrev" aria-label="Zurück">←</button><button id="bNext" aria-label="Weiter">→</button><button id="bNotes">Notizen</button><button id="bRef">Referentenansicht</button><button id="bFull">Vollbild</button><button id="bHelp">?</button></div>
+<div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
+<div id="notes" hidden></div>
+<div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
+<script src="engine.js?v=20261204d"></script>
+</body>
+</html>
