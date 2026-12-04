@@ -1,6 +1,8 @@
 /* Kaderschmiede-Präsentationen: Folien, Klick-Schritte, Countdowns mit Ton, Notizen, Referentenansicht.
    Eine Folie = <section> in #stage. Schritte: data-step="1", "2" … Countdown: <div class="timer [mini]"
    data-total="600" data-split="420" data-rounds="3" data-phases="Gespräch|Feedback"></div>.
+   data-split darf mehrere Checkpoints haben ("240,600,1020"); Elemente mit data-phase="0", "1" … auf der Folie
+   werden dann als aktuell (.jetzt) oder erledigt (.vorbei) markiert.
    Countdown-Runden starten nach den normalen Schritten der Folie, je Klick eine Runde.
    Ansichten über ?ansicht=: einzeln (Standard), referent (Steuerung mit Vorschau und Notizen), publikum (nur Folie).
    Fenster derselben Präsentation halten sich über BroadcastChannel synchron. */
@@ -12,16 +14,21 @@
   const TEMPLATE = mainStage.innerHTML;
   const fmt = s => { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
 
+  const splitsOf = el => String(el.dataset.split || "").split(",").map(Number).filter(x => x > 0);
+  const ENDE = 99;
   /* ---------- Deck vorbereiten (Haupt-Bühne und Vorschau) ---------- */
   function prepare(stage){
     const slides = [...stage.querySelectorAll(":scope > section")];
     slides.forEach(s => s.classList.add("slide"));
     slides.forEach(sl => sl.querySelectorAll(".timer").forEach(el => {
-      const total = Number(el.dataset.total), split = Number(el.dataset.split || 0), min = Math.round(total / 60);
+      const total = Number(el.dataset.total), sp = splitsOf(el), min = Math.round(total / 60);
       const ticks = min <= 15 ? Array.from({length: min + 1}, (_, i) => i === min ? `${i} Min` : String(i)) : ["0", `${min} Min`];
+      const skala = sp.length > 1
+        ? `<div class="skala abs">${[0, ...sp, total].map((t, i, a) => `<span style="left:${t / total * 100}%">${i === a.length - 1 ? `${Math.round(t / 60)} Min` : Math.round(t / 60)}</span>`).join("")}</div>`
+        : `<div class="skala">${ticks.map(t => `<span>${t}</span>`).join("")}</div>`;
       el.innerHTML = `<div class="uhr warte"></div><div class="tinfo"><p class="phase"></p>
-        <div class="spur"><div class="lauf"></div>${split ? `<div class="trenner" style="left:${split / total * 100}%"></div>` : ""}</div>
-        ${el.classList.contains("mini") ? "" : `<div class="skala">${ticks.map(t => `<span>${t}</span>`).join("")}</div>`}</div>`;
+        <div class="spur"><div class="lauf"></div>${sp.map(x => `<div class="trenner" style="left:${x / total * 100}%"></div>`).join("")}</div>
+        ${el.classList.contains("mini") ? "" : skala}</div>`;
     }));
     return {stage, slides};
   }
@@ -88,30 +95,36 @@
     const m = Number(el.dataset.total) / 60, mt = Number.isInteger(m) ? `${m} Minuten` : fmt(Number(el.dataset.total));
     return rounds(el) > 1 ? `Klick startet Runde ${round}` : `Klick startet ${mt}`;
   }
-  /* Countdown einer Folie zeichnen; gibt die Phase zurück (0 läuft, 1 zweite Phase, 2 vorbei, -1 wartet) */
+  /* Countdown einer Folie zeichnen; gibt die Phase zurück (0, 1, 2 … laufende Phase, ENDE vorbei, -1 wartet) */
+  function markPhases(sl, k){
+    sl.querySelectorAll("[data-phase]").forEach(e => { const n = Number(e.dataset.phase); e.classList.toggle("jetzt", k !== -1 && k !== ENDE && n === k); e.classList.toggle("vorbei", k !== -1 && (k === ENDE || n < k)); });
+  }
   function paintTimer(deck, cur, step, t, idleRound){
     const sl = deck.slides[cur], el = timerOf(sl);
     if (!el) return -1;
-    const total = Number(el.dataset.total), split = Number(el.dataset.split || 0), rs = rounds(el);
+    const total = Number(el.dataset.total), sp = splitsOf(el), rs = rounds(el);
     const uhr = el.querySelector(".uhr"), ph = el.querySelector(".phase"), lauf = el.querySelector(".lauf");
     if (!t){
       const done = step - reveals(sl);
       uhr.textContent = fmt(total); uhr.classList.add("warte"); lauf.style.width = "0";
       ph.className = "phase"; ph.textContent = idleText(el, idleRound || Math.max(1, done + 1));
+      markPhases(sl, -1);
       return -1;
     }
     const now = t.paused || Date.now(), elapsed = (now - t.started) / 1000, left = total - elapsed;
-    const phase = left <= 0 ? 2 : (split && elapsed >= split ? 1 : 0);
+    const phase = left <= 0 ? ENDE : sp.filter(x => elapsed >= x).length;
+    markPhases(sl, phase);
     uhr.classList.remove("warte");
     uhr.textContent = fmt(left);
     lauf.style.width = Math.min(100, elapsed / total * 100) + "%";
-    if (phase === 2){
+    if (phase === ENDE){
       ph.className = "phase ende";
       ph.textContent = rs > 1 ? (t.round < rs ? `Runde ${t.round} vorbei · Klick startet Runde ${t.round + 1}` : `Alle ${rs} Runden vorbei`) : "Zeit ist um";
     } else {
       const names = (el.dataset.phases || "Gespräch|Feedback").split("|");
-      ph.className = "phase" + (phase === 1 ? " zwei" : "");
-      ph.textContent = (rs > 1 ? `Runde ${t.round} · ` : "") + (split ? names[phase] : "läuft") + (t.paused ? " · Pause (P)" : "");
+      ph.className = "phase" + (phase % 2 === 1 ? " zwei" : "");
+      const bis = sp.length > 1 && phase < sp.length ? ` · noch ${fmt(sp[phase] - elapsed)}` : "";
+      ph.textContent = (rs > 1 ? `Runde ${t.round} · ` : "") + (sp.length ? (names[phase] || "") + bis : "läuft") + (t.paused ? " · Pause (P)" : "");
     }
     return phase;
   }
@@ -144,7 +157,7 @@
   function loop(){
     const phase = state.ende ? -1 : paintTimer(main, state.cur, state.step, state.timer);
     const key = state.timer ? `${state.cur}:${state.timer.round}:${state.timer.started}` : "";
-    if (key && key === lastKey && phase > lastPhase && phase >= 1 && soundHere()) beep(phase === 2 ? 3 : 2);
+    if (key && key === lastKey && phase > lastPhase && phase >= 1 && soundHere()) beep(phase === ENDE ? 3 : 2);
     lastKey = key; lastPhase = phase;
     if (role === "referent") tickReferent();
     requestAnimationFrame(loop);

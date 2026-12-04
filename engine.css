@@ -27,6 +27,10 @@ body{margin:0;background:#0A0A0A;color:#FFFFFF;font-family:'Work Sans',Arial,san
 .timer .lauf{position:absolute;top:0;bottom:0;left:0;width:0;background:#B71C1C}
 .timer .trenner{position:absolute;top:0;bottom:0;width:6px;margin-left:-3px;background:#F5F2EE}
 .timer .skala{display:flex;justify-content:space-between;font-size:22px;color:#8A8A8A;font-variant-numeric:tabular-nums}
+.timer .skala.abs{display:block;position:relative;height:28px}
+.timer .skala.abs span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.timer .skala.abs span:first-child{transform:none}
+.timer .skala.abs span:last-child{transform:translateX(-100%)}
 .akzent .timer .spur,.rot .timer .spur{background:rgba(10,10,10,.45)}
 .akzent .timer .lauf,.rot .timer .lauf{background:#F5F2EE}
 .akzent .timer .skala,.rot .timer .skala,.akzent .timer .uhr.warte,.rot .timer .uhr.warte,.akzent .timer .phase,.rot .timer .phase{color:#F5F2EE}
