@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Die Macht der Fragen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap">
+<style>
+/* Stornofabrik CI: fast schwarz, ein Signature-Rot, echtes Weiß. Display Dharma Gothic E in Versalien, Fließtext Work Sans. */
+:root{
+  --black:#0A0A0A; --ink2:#1F1F1F; --rule:#2A2A2A;
+  --white:#FFFFFF; --bone:#F5F2EE; --fog:#BFBFBF; --fog2:#8A8A8A;
+  --red:#B71C1C; --redhot:#E04848; --redsoft:#2A1010;
+}
+body{font-family:'Work Sans',Arial,sans-serif;color:var(--white)}
+section{padding:128px;background:var(--black);color:var(--white);display:flex;flex-direction:column;gap:40px}
+h1,h2,h3{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:1px}
+p{margin:0;font-size:32px;line-height:1.3}
+.eyebrow{font-size:26px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:var(--redhot)}
+.leise{color:var(--fog)}
+
+/* Titel und Statements */
+section.titel{background:radial-gradient(ellipse at center,#4A0A0A 0%,#0A0A0A 75%);justify-content:center}
+.riesig{font-size:260px;line-height:.85}
+.unterzeile{font-size:40px;line-height:1.3;color:var(--fog);max-width:1300px}
+.unten{margin-top:auto;font-size:26px;color:var(--fog2)}
+section.rot{background:radial-gradient(ellipse at center,#B71C1C 0%,#7F1212 55%,#4A0A0A 85%,#0A0A0A 100%);justify-content:center;align-items:center}
+.rot .eyebrow{color:var(--bone)}
+.statement{font-size:220px;line-height:.88;text-align:center}
+.rot .sub{font-size:40px;color:var(--bone);text-align:center}
+
+/* Demo und Aufstellung */
+.gross{font-size:150px;line-height:.9}
+.auftrag{display:flex;flex-direction:column;gap:22px;border-left:8px solid var(--red);padding-left:40px}
+.auftrag p{font-size:44px;line-height:1.2}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:40px;flex:1}
+.rolle{background:var(--ink2);border-top:8px solid var(--red);padding:44px;display:flex;flex-direction:column;gap:18px}
+.rolle h3{font-size:120px;line-height:.9}
+.rolle .wo{font-size:40px;line-height:1.2;font-weight:600;color:var(--redhot)}
+.rolle .was{font-size:32px;line-height:1.3;color:var(--fog)}
+.regeln{display:flex;gap:40px}
+.regel{flex:1;font-size:30px;line-height:1.3;color:var(--fog);border-top:3px solid var(--rule);padding-top:16px}
+.regel b{color:var(--white)}
+
+/* QR */
+.qrzeile{display:flex;gap:96px;align-items:center;flex:1}
+.qrbox{background:var(--white);padding:24px;box-shadow:0 0 0 8px var(--red)}
+.qrtext{display:flex;flex-direction:column;gap:28px;flex:1}
+.qrtext p.hinweis{font-size:36px;line-height:1.3;color:var(--fog)}
+
+/* Fall-Folien: nur der PP sieht sie */
+section.fall{padding:88px 112px;gap:28px}
+.fallkopf{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.fallkopf h2{font-size:130px;line-height:.85}
+.fallkopf .person{font-size:30px;color:var(--fog);text-align:right}
+.vorlesen{background:var(--redsoft);border-left:8px solid var(--red);padding:26px 36px;display:flex;flex-direction:column;gap:8px}
+.vorlesen .label{font-size:24px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--redhot)}
+.vorlesen .zitat{font-size:36px;line-height:1.3;color:var(--bone);font-style:italic}
+.felder{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;flex:1}
+.feld{display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--rule);padding-top:14px}
+.feld .label{font-size:24px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--redhot)}
+.feld .text{font-size:28px;line-height:1.32;color:var(--white)}
+.feld.ja{border-top-color:var(--red)}
+
+.titel .riesig,.auftrag,.rolle{animation:rein .5s ease-out both}
+.rolle{animation-delay:calc(var(--i) * 140ms)}
+@keyframes rein{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+</style>
+<link rel="stylesheet" href="engine.css">
+</head>
+<body>
+<div id="viewport"><div id="stage" class="stage">
+<section id="cover" class="titel">
+<p class="eyebrow">KADERSCHMIEDE · GRUPPE 2 · PARTNERPROZESS</p>
+<h1 class="riesig">Die Macht<br>der Fragen</h1>
+<p class="unterzeile">Ein PP wird nicht überredet. Er findet über deine Fragen seine eigenen Gründe.</p>
+<p class="unten">Jan Mähser · 08.12.2026</p>
+<aside>Impuls Jan, ca. 5 Minuten: Warum Fragen im Partnerprozess unverzichtbar sind. Wenn dein Direkter das noch nicht kann, ist das deine Aufgabe als FK, und dafür braucht er Gelegenheiten zum Üben.</aside>
+</section>
+
+<section id="demo">
+<p class="eyebrow">LIVE-DEMO</p>
+<h2 class="gross">Jan ist der PP</h2>
+<div class="auftrag">
+<p>Finde heraus, was ihn catcht.</p>
+<p>Finde heraus, was ihn begeistert.</p>
+<p>Gewinn ihn als Vertriebspartner.</p>
+</div>
+<p class="leise unten">2–3 Freiwillige recruiten nacheinander, je ca. 5 Minuten. Alle anderen achten darauf: Welche Frage öffnet ihn, welche macht ihn zu?</p>
+<aside>Jan überlegt sich vorher, wer er als PP ist und was ihn wirklich catcht. Das verrät er nur, wenn gut gefragt wird. Nach jedem Recruiter kurz in die Runde: Was hat funktioniert, was nicht?</aside>
+</section>
+
+<section id="qr">
+<div class="qrzeile">
+<div class="qrbox"><img src="img/qr-fragenkatalog.png" alt="QR-Code zum Fragenkatalog" style="width:600px;height:600px;object-fit:contain"></div>
+<div class="qrtext">
+<p class="eyebrow">JETZT AUFS HANDY</p>
+<h2 class="gross">Der Fragenkatalog</h2>
+<p class="hinweis">QR-Code scannen. Über 200 Fragen aus Jans Sammlung, mit Suche und Merkliste.</p>
+<p class="hinweis">Markier dir mit ★ die Fragen, die du gleich ausprobieren willst.</p>
+</div>
+</div>
+<aside>Der QR-Code führt auf https://epicfinance.github.io/fragenkatalog/ und öffnet im Browser, auch auf Handys mit Claude-App.</aside>
+</section>
+
+<section id="aufstellung">
+<p class="eyebrow">ZWEIERGRUPPEN · GEGENÜBER HINSETZEN</p>
+<div class="zwei">
+<div class="rolle" style="--i:0">
+<h3>Recruiter</h3>
+<p class="wo">Rücken zum Beamer.</p>
+<p class="was">Du drehst dich nicht um. Finde über Fragen heraus, wer dein PP ist, was ihn antreibt und wie du ihn gewinnst.</p>
+</div>
+<div class="rolle" style="--i:1">
+<h3>PP</h3>
+<p class="wo">Blick auf den Beamer.</p>
+<p class="was">Lies dein Eingangsstatement vor. Den Rest gibst du nur preis, wenn gut gefragt wird. Stell dich ruhig quer: Einwände, Ausflüchte, alles erlaubt.</p>
+</div>
+</div>
+<div class="regeln">
+<p class="regel"><b>10 Minuten</b> pro Fall</p>
+<p class="regel"><b>4 Fälle</b>, jeder ist zweimal Recruiter und zweimal PP</p>
+<p class="regel"><b>Nach Fall 2</b> Plätze tauschen</p>
+</div>
+<aside>Erst wenn alle sitzen und die Recruiter mit dem Rücken zum Beamer sind, zur nächsten Folie weiter.</aside>
+</section>
+
+<section id="muster" class="fall">
+<div class="fallkopf">
+<div><p class="eyebrow">SO SIEHT DEIN FALL AUS · MUSTER</p><h2>Name des Falls</h2></div>
+<p class="person">Name, Alter</p>
+</div>
+<div class="vorlesen">
+<p class="label">Das liest du vor</p>
+<p class="zitat">Dein Eingangsstatement. Das liest du dem Recruiter zu Beginn einfach vor. Mehr verrätst du am Anfang nicht.</p>
+</div>
+<div class="felder">
+<div class="feld"><p class="label">Verdeckt</p><p class="text">Deine echte Lage. Die gibst du nur preis, wenn der Recruiter gezielt danach fragt.</p></div>
+<div class="feld"><p class="label">Was dich antreibt</p><p class="text">Dein eigentliches Motiv. Das muss der Recruiter herausfinden, du sagst es nicht von selbst.</p></div>
+<div class="feld"><p class="label">Deine Einwände</p><p class="text">Damit stellst du dich quer. Bring sie, wenn es passt, auch gern mehrmals.</p></div>
+<div class="feld ja"><p class="label">Du sagst ja, wenn</p><p class="text">das passiert. Erst dann lässt du dich gewinnen, vorher nicht.</p></div>
+</div>
+<aside>Muster ohne Fall: zeigen, wo der PP was findet. Danach geht es mit Fall 1 los.</aside>
+</section>
+
+<section id="fall1" class="fall">
+<div class="fallkopf">
+<div><p class="eyebrow">FALL 1 · NUR FÜR DEN PP</p><h2>Der Ausgebremste</h2></div>
+<p class="person">Marc, 29</p>
+</div>
+<div class="vorlesen">
+<p class="label">Das liest du vor</p>
+<p class="zitat">„Hi, ich bin Marc, 29. Ich arbeite seit acht Jahren im Einkauf bei einem großen Industriekonzern. Tarifvertrag, gutes Gehalt, sicherer Job. Eigentlich läuft’s.“</p>
+</div>
+<div class="felder">
+<div class="feld"><p class="label">Verdeckt</p><p class="text">Dein Gehalt ist durch den Tarif gedeckelt. Die Beförderung zur Teamleitung ging zweimal an jemand anderen.</p></div>
+<div class="feld"><p class="label">Was dich antreibt</p><p class="text">Du fühlst dich unterschätzt und willst zeigen, was du kannst. Leistung soll zählen.</p></div>
+<div class="feld"><p class="label">Deine Einwände</p><p class="text">„Strukturvertrieb hat einen miesen Ruf.“<br>„Ich geb doch keinen sicheren Konzernjob auf.“</p></div>
+<div class="feld ja"><p class="label">Du sagst ja, wenn</p><p class="text">du nebenberuflich starten kannst und dein Einkommen von deiner Leistung abhängt.</p></div>
+</div>
+<div class="timer mini" data-total="600"></div>
+<aside>10 Minuten. Der Recruiter sitzt mit dem Rücken zum Beamer und sieht diese Folie nicht.</aside>
+</section>
+
+<section id="fall2" class="fall">
+<div class="fallkopf">
+<div><p class="eyebrow">FALL 2 · NUR FÜR DEN PP</p><h2>Der Zeitlose</h2></div>
+<p class="person">Daniel, 34</p>
+</div>
+<div class="vorlesen">
+<p class="label">Das liest du vor</p>
+<p class="zitat">„Hey, ich bin Daniel, 34. Ich bin Pflegefachkraft im Krankenhaus und arbeite im Schichtdienst. Ich bin verheiratet und hab zwei Kinder, drei und fünf.“</p>
+</div>
+<div class="felder">
+<div class="feld"><p class="label">Verdeckt</p><p class="text">Du bist erschöpft und siehst die Kinder zu wenig. Das Geld reicht knapp, am Monatsende wird es eng.</p></div>
+<div class="feld"><p class="label">Was dich antreibt</p><p class="text">Zeit für die Familie, ein eigener Rhythmus statt Dienstplan. Und du willst Menschen helfen.</p></div>
+<div class="feld"><p class="label">Deine Einwände</p><p class="text">„Ich kann nicht verkaufen.“ „Dafür hab ich keine Zeit.“<br>„Meine Frau hält davon nichts. Dann seh ich die Kinder ja noch weniger.“</p></div>
+<div class="feld ja"><p class="label">Du sagst ja, wenn</p><p class="text">du den Geldengpass nebenberuflich schnell lösen kannst und mittelfristig deine Zeit frei einteilst. Pluspunkt: Leuten helfen wie in der Pflege, und deine Frau darf mit zum Termin.</p></div>
+</div>
+<div class="timer mini" data-total="600"></div>
+<aside>10 Minuten. Danach Plätze tauschen, die nächste Folie sagt es an.</aside>
+</section>
+
+<section id="tausch" class="rot">
+<p class="eyebrow">HALBZEIT</p>
+<h2 class="statement">Plätze tauschen</h2>
+<p class="sub">Wer Recruiter war, ist jetzt PP und schaut auf den Beamer.</p>
+<aside>Erst weiter zu Fall 3, wenn alle umgesetzt sind und die neuen Recruiter mit dem Rücken zum Beamer sitzen.</aside>
+</section>
+
+<section id="fall3" class="fall">
+<div class="fallkopf">
+<div><p class="eyebrow">FALL 3 · NUR FÜR DEN PP</p><h2>Der Wettkämpfer</h2></div>
+<p class="person">Tim, 22</p>
+</div>
+<div class="vorlesen">
+<p class="label">Das liest du vor</p>
+<p class="zitat">„Moin, ich bin Tim, 22. Ich studiere BWL im fünften Semester und spiele Fußball in der Oberliga. Nebenbei hab ich einen Minijob.“</p>
+</div>
+<div class="felder">
+<div class="feld"><p class="label">Verdeckt</p><p class="text">Du lebst von Bafög und Minijob und willst früh finanziell unabhängig sein.</p></div>
+<div class="feld"><p class="label">Was dich antreibt</p><p class="text">Wettbewerb, Team und Ranglisten. Du willst gewinnen, nicht nur mitspielen.</p></div>
+<div class="feld"><p class="label">Deine Einwände</p><p class="text">„Ich muss erst mein Studium fertig machen.“<br>„Was sagen meine Eltern?“</p></div>
+<div class="feld ja"><p class="label">Du sagst ja, wenn</p><p class="text">du Teamgefühl spürst, die Karrierestufen wie ein Liga-System funktionieren und du neben dem Studium starten kannst.</p></div>
+</div>
+<div class="timer mini" data-total="600"></div>
+<aside>10 Minuten. Neue Rollenverteilung seit dem Tausch.</aside>
+</section>
+
+<section id="fall4" class="fall">
+<div class="fallkopf">
+<div><p class="eyebrow">FALL 4 · NUR FÜR DEN PP</p><h2>Der Meister</h2></div>
+<p class="person">Andreas, 31</p>
+</div>
+<div class="vorlesen">
+<p class="label">Das liest du vor</p>
+<p class="zitat">„Hi, ich bin Andreas, 31. Ich bin Elektromeister und arbeite in einem Elektrobetrieb hier in der Region. Den Meister hab ich vor zwei Jahren gemacht.“</p>
+</div>
+<div class="felder">
+<div class="feld"><p class="label">Verdeckt</p><p class="text">Ein Bekannter hat dir mal eine schlechte Versicherung verkauft, darüber ärgerst du dich bis heute. Du träumst vom eigenen kleinen Betrieb und bist super engagiert und fleißig.</p></div>
+<div class="feld"><p class="label">Was dich antreibt</p><p class="text">Du denkst wie ein Unternehmer und willst etwas Eigenes aufbauen.</p></div>
+<div class="feld"><p class="label">Deine Einwände</p><p class="text">„Ihr seid doch alle gleich.“ „Ich will mir einen eigenen Betrieb aufbauen, nicht in der Finanzbranche. Davon versteh ich nichts. Hier bin ich Meister. Das geb ich nicht auf.“</p></div>
+<div class="feld ja"><p class="label">Du sagst ja, wenn</p><p class="text">du ehrliche Beratung als Gegenentwurf erlebst und hier die Blaupause bekommst, wie man ein eigenes Business aufbaut und Kunden gewinnt.</p></div>
+</div>
+<div class="timer mini" data-total="600"></div>
+<aside>10 Minuten. Letzter Fall, danach zurück ins Plenum.</aside>
+</section>
+
+<section id="abschluss" class="rot">
+<p class="eyebrow">ABSCHLUSS</p>
+<h2 class="statement">Welche Frage hat<br>bei dir gezündet?</h2>
+<p class="sub">Eine Frage pro Person, laut in die Runde.</p>
+<aside>2 Minuten. Wer will, markiert sich die genannten Fragen direkt im Fragenkatalog mit ★.</aside>
+</section>
+</div></div>
+<div id="hud"><a href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Agenda</a><span id="pos"></span><button id="bPrev" aria-label="Zurück">←</button><button id="bNext" aria-label="Weiter">→</button><button id="bNotes">Notizen</button><button id="bRef">Referentenansicht</button><button id="bFull">Vollbild</button><button id="bHelp">?</button></div>
+<div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
+<div id="notes" hidden></div>
+<div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
+<script src="engine.js"></script>
+</body>
+</html>

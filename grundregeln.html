@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Kaderschmiede Grundregeln</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap">
+<style>
+/* Stornofabrik CI wie die anderen Kaderschmiede-Decks: fast schwarz, ein Signature-Rot. Display Dharma Gothic E in Versalien, Fließtext Work Sans. */
+:root{
+  --black:#0A0A0A; --ink:#161616; --ink2:#1F1F1F; --rule:#2A2A2A;
+  --white:#FFFFFF; --bone:#F5F2EE; --fog:#BFBFBF; --fog2:#8A8A8A;
+  --red:#B71C1C; --redhot:#E04848;
+}
+body{font-family:'Work Sans',Arial,sans-serif;color:var(--white)}
+section{padding:128px;background:var(--black);color:var(--white);display:flex;flex-direction:column;gap:36px}
+h2{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:1px;font-size:130px;line-height:.9}
+p{font-size:30px;line-height:1.35;margin:0}
+.eyebrow{font-size:26px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:var(--redhot)}
+.regeln{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;margin-top:auto}
+.regel{background:var(--ink2);border-top:8px solid var(--red);padding:36px 36px 40px;display:flex;flex-direction:column;gap:14px}
+.regel .kopf{display:flex;gap:20px;align-items:baseline}
+.regel .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:72px;line-height:.9;color:var(--red)}
+.regel .titel{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:60px;line-height:.95;text-transform:uppercase;color:var(--white)}
+.regel .text{color:var(--fog);font-size:28px}
+@keyframes rein{from{opacity:0;transform:translateY(24px)}}
+.regel{animation:rein .45s ease-out both}
+.regel:nth-child(2){animation-delay:.08s}
+.regel:nth-child(3){animation-delay:.16s}
+.regel:nth-child(4){animation-delay:.24s}
+.regel:nth-child(5){animation-delay:.32s}
+.regel:nth-child(6){animation-delay:.4s}
+
+</style>
+<link rel="stylesheet" href="engine.css">
+</head>
+<body>
+<div id="viewport"><div id="stage" class="stage">
+<section id="regeln">
+<p class="eyebrow">KADERSCHMIEDE · ZWEI TAGE</p>
+<h2>Spielregeln</h2>
+<div class="regeln">
+<div class="regel"><div class="kopf"><p class="nr">1</p><p class="titel">Pünktlich</p></div><p class="text">Jeder Block startet auf die Minute. Auch nach der Pause.</p></div>
+<div class="regel"><div class="kopf"><p class="nr">2</p><p class="titel">Zeigen statt erzählen</p></div><p class="text">Kalender, Listen, Chats auf. Wir schauen auf das, was wirklich da ist.</p></div>
+<div class="regel"><div class="kopf"><p class="nr">3</p><p class="titel">Handy ist Werkzeug</p></div><p class="text">Cockpit, Kalender, WhatsApp fürs Team: ja. Alles andere wartet bis zur Pause.</p></div>
+<div class="regel"><div class="kopf"><p class="nr">4</p><p class="titel">Ehrlich, auch zu dir</p></div><p class="text">Keine Ausreden, kein Mimimi. Die unangenehmen Fragen sind die guten.</p></div>
+<div class="regel"><div class="kopf"><p class="nr">5</p><p class="titel">Bleibt im Raum</p></div><p class="text">Namen und Zahlen aus euren Teams gehen hier nicht raus.</p></div>
+<div class="regel"><div class="kopf"><p class="nr">6</p><p class="titel">Raus mit Datum</p></div><p class="text">Kein „mal schauen“. Jede Erkenntnis bekommt einen Termin im Kalender.</p></div>
+</div>
+<aside>Zum Start in Gruppe 1 und Gruppe 2 zeigen, ca. 2 Minuten. Kurz jede Regel ansagen, bei 2 und 3 erklären, warum: Wir arbeiten an echten Kalendern, Listen und Chats, deshalb brauchen alle Laptop und Handy. Bei 5: In den Gruppen sehen andere eure Organigramme und Zahlen.</aside>
+</section>
+</div></div>
+<div id="hud"><a href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Agenda</a><span id="pos"></span><button id="bPrev" aria-label="Zurück">←</button><button id="bNext" aria-label="Weiter">→</button><button id="bNotes">Notizen</button><button id="bRef">Referentenansicht</button><button id="bFull">Vollbild</button><button id="bHelp">?</button></div>
+<div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
+<div id="notes" hidden></div>
+<div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
+<script src="engine.js"></script>
+</body>
+</html>

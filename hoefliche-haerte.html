@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Führung: Höfliche Härte</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap">
+<style>
+/* Stornofabrik CI wie die anderen Kaderschmiede-Decks: fast schwarz, ein Signature-Rot. Display Dharma Gothic E in Versalien, Fließtext Work Sans. */
+:root{
+  --black:#0A0A0A; --ink:#161616; --ink2:#1F1F1F; --rule:#2A2A2A;
+  --white:#FFFFFF; --bone:#F5F2EE; --fog:#BFBFBF; --fog2:#8A8A8A;
+  --red:#B71C1C; --redhot:#E04848;
+}
+body{font-family:'Work Sans',Arial,sans-serif;color:var(--white)}
+section{padding:128px;background:var(--ink);color:var(--white);display:flex;flex-direction:column;gap:40px}
+section.dunkel{background:var(--black);color:var(--white)}
+section.akzent{background:radial-gradient(ellipse at center,#B71C1C 0%,#7F1212 55%,#4A0A0A 85%,#0A0A0A 100%);color:var(--white)}
+h1,h2,h3{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:1px}
+h1{font-size:220px;line-height:.86}
+h2{font-size:130px;line-height:.9}
+h3{font-size:64px;line-height:.95}
+p{font-size:34px;line-height:1.35;margin:0}
+.eyebrow{font-size:26px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:var(--redhot)}
+.akzent .eyebrow{color:var(--bone)}
+.leise{color:var(--fog)}
+.unten{margin-top:auto}
+.akzent .unten{color:var(--bone)}
+
+/* 3H-Regel */
+.dreih{display:flex;flex-direction:column;gap:0}
+.dreih p{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:200px;line-height:.86;text-transform:uppercase;letter-spacing:2px;color:var(--white)}
+.dreih .h{color:var(--red)}
+.regelzeile{font-size:38px;color:var(--bone)}
+
+/* Frage an die Runde */
+.grossfrage{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:190px;line-height:.88;text-transform:uppercase;margin:0}
+.flip{display:flex;gap:28px;align-items:center}
+.flip .strich{width:120px;height:8px;background:var(--red)}
+.flip p{font-size:34px;color:var(--fog)}
+
+/* Karten */
+.drei{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.karte{background:var(--ink2);border-top:8px solid var(--red);padding:40px;display:flex;flex-direction:column;gap:18px}
+.karte h3{color:var(--white);font-size:76px}
+.karte p{color:var(--fog);font-size:30px;line-height:1.35}
+.karte .zitat{color:var(--bone);font-style:italic}
+.bottomline{border-left:10px solid var(--red);padding-left:36px}
+.bottomline p{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:96px;line-height:.92;text-transform:uppercase;color:var(--white)}
+
+/* Drill */
+.rollen{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.rolle{background:var(--ink2);border-top:8px solid var(--rule);padding:40px;display:flex;flex-direction:column;gap:14px}
+.rolle.fk{border-top-color:var(--red)}
+.rolle .wer{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:96px;line-height:.9;text-transform:uppercase;color:var(--white)}
+.rolle p{color:var(--fog);font-size:30px}
+.takt{display:flex;gap:48px;align-items:baseline}
+.takt p{font-size:32px;color:var(--bone)}
+.takt b{color:var(--redhot)}
+
+/* Eskalationsstufen */
+.stufen{display:grid;grid-template-columns:1fr 1fr 1fr 300px;gap:32px}
+.stufe{background:var(--ink2);border-top:8px solid var(--rule);padding:36px;display:flex;flex-direction:column;gap:14px}
+.stufe.drei3{border-top-color:var(--red)}
+.stufe .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:120px;line-height:.85;color:var(--red)}
+.stufe h3{font-size:56px}
+.stufe p{color:var(--fog);font-size:28px;line-height:1.35}
+.qrkarte{background:var(--ink2);border-top:8px solid var(--red);padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.qrweiss{background:var(--white);padding:10px}
+.qrkarte .qrtitel{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:56px;font-weight:700;line-height:.95;text-transform:uppercase;color:var(--white);text-align:center}
+.qrkarte .qrsub{font-size:24px;line-height:1.3;color:var(--fog);text-align:center}
+.fussnote{font-size:26px;color:var(--fog2)}
+
+/* Abschluss */
+.abschlussfragen{display:flex;flex-direction:column;gap:36px}
+.abschlussfragen p{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:112px;line-height:.9;text-transform:uppercase;color:var(--white)}
+.abschlussfragen p.zwei{color:var(--bone);font-size:84px}
+
+/* Ankunft */
+@keyframes rein{from{opacity:0;transform:translateY(24px)}}
+.dreih p{animation:rein .5s ease-out both}
+.dreih p:nth-child(2){animation-delay:.15s}
+.dreih p:nth-child(3){animation-delay:.3s}
+.rollen .rolle{animation:rein .45s ease-out both}
+.rollen .rolle:nth-child(2){animation-delay:.12s}
+.rollen .rolle:nth-child(3){animation-delay:.24s}
+
+section.drill{gap:30px}
+.drill h2{font-size:112px}
+
+</style>
+<link rel="stylesheet" href="engine.css">
+</head>
+<body>
+<div id="viewport"><div id="stage" class="stage">
+<section id="regel" class="dunkel">
+<p class="eyebrow">KADERSCHMIEDE · FÜHRUNG</p>
+<div class="dreih">
+<p><span class="h">H</span>öfliche</p>
+<p><span class="h">H</span>ärte</p>
+<p><span class="h">H</span>ilft</p>
+</div>
+<p class="regelzeile unten">Es heißt 3H, weil du alle drei brauchst. Nicht nur zwei.</p>
+<aside>Impuls Alex, 10 Minuten. Viele VPs verhalten sich gerade wie ein Sauhaufen: zu spät, Kamera aus, keine Zu- oder Absagen, unvorbereitet. Kann ein Sauhaufen ein erfolgreiches Unternehmen sein? Wie führe ich jemanden, der selbständig ist und dem ich nichts anweisen kann? Über Vorbild, Erfahrung und seine Ziele. Menschen wachsen nur außerhalb ihrer Komfortzone, und da gehen sie nicht freiwillig hin. VPs gehen nicht, weil man sie zu hart anfasst, sondern weil die FK zu weich ist. Sei nicht der Anwalt deines Teams. Eigene Geschichte: Wer hat dich über deine rote Linie gebracht?</aside>
+</section>
+
+<section id="fluktuation" class="dunkel">
+<p class="eyebrow">SAMMELN</p>
+<p class="grossfrage">Warum fluktuieren Vertriebspartner?</p>
+<div class="flip unten"><div class="strich"></div><p>Zurufe aus der Runde, Alex schreibt am Flipchart mit.</p></div>
+<aside>10 Minuten. Erst sammeln lassen, nicht kommentieren. Falls es stockt, aus dem Dokument: fehlendes Binding, keine Härte, Nutzen für den VP nicht klar, Big 5 nicht gemacht, Misserfolg, keine Kontinuität, fehlende Folgetermine, keine Führung (Geko, Planungen), keine Teilnahme an Ausbildung und Terminieren, keine Netzwerkliste, Stillstand in der eigenen Entwicklung, fehlender Wille oder Fokus, Ziele und Ängste nicht sauber behandelt. Am Ende zeigen: Fast alles läuft auf fehlende Härte hinaus. Dann: Hand aufs Herz, wer hat Einwandbehandlung bei Partnern schon mal trainiert? Bei Kunden machen es alle.</aside>
+</section>
+
+<section id="werkzeuge">
+<p class="eyebrow">EINWAND ODER VORWAND? · DEINE WERKZEUGE</p>
+<div class="drei">
+<div class="karte" data-step="1"><h3>GFK</h3><p>Gewaltfreie Kommunikation: Beobachtung, Gefühl, Bedürfnis, Bitte.</p></div>
+<div class="karte" data-step="2"><h3>Du und wir</h3><p class="zitat">„Ich glaube, du hast dir gerade ein Eigentor geschossen. Wie bekommen wir gemeinsam hin, dass das nicht mehr vorkommt?“</p></div>
+<div class="karte" data-step="3"><h3>Lobkritik</h3><p>Erst ehrlich anerkennen, was gut läuft. Dann klar benennen, was sich ändern muss.</p></div>
+</div>
+<div class="bottomline unten"><p>Der Vertriebspartner ist dein wichtigster Kunde.</p></div>
+<aside>5 Minuten. Die drei Werkzeuge per Klick nacheinander einblenden, die Bottom Line steht die ganze Zeit. Wie beim Kunden: Erst herausfinden, ob es ein Einwand oder ein Vorwand ist. Der Partner investiert viel mehr Zeit als ein Kunde, also musst du bei ihm ein noch besserer Verkäufer sein. Nicht jeder Einwand muss sofort gelöst werden: aufschreiben und den Mentor einbeziehen.</aside>
+</section>
+
+<section id="drill" class="dunkel drill">
+<p class="eyebrow">DRILL IN DREIERN</p>
+<h2>3 Runden à 10 Minuten</h2>
+<div class="rollen">
+<div class="rolle fk"><p class="wer">FK</p><p>Bleibt höflich und gibt nicht nach. Ziel ist eine konkrete Zusage mit Datum.</p></div>
+<div class="rolle"><p class="wer">VP</p><p>Zieht eine Einwandkarte und verteidigt seine Ausrede mit voller Überzeugung.</p></div>
+<div class="rolle"><p class="wer">Beobachter</p><p>Hat die FK die Ausrede irgendwo geschluckt? Wurde sie laut oder kalt?</p></div>
+</div>
+<div class="timer unten" data-total="600" data-split="420" data-rounds="3" data-phases="Gespräch|Feedback vom Beobachter"></div>
+<aside>35 Minuten inklusive Wechsel. Jeder Klick startet eine Runde mit 10 Minuten: 7 Minuten Gespräch, dann 3 Minuten Feedback. Beim Wechsel und am Ende kommt ein Ton, P pausiert. Nach der Runde Rollen tauschen und für die nächste Runde klicken. Rik und Sascha laufen rum und spielen selbst den VP, wenn eine Gruppe es sich zu leicht macht.</aside>
+</section>
+
+<section id="stufen">
+<p class="eyebrow">WENN DIE ABSPRACHE NICHT GEHALTEN WIRD</p>
+<h2>Eskalationsstufen</h2>
+<div class="stufen">
+<div class="stufe" data-step="1"><p class="nr">1</p><h3>Ansprechen</h3><p>Beobachtung schildern, fragen, woher das kommt. Gemeinsam eine Lösung finden, konkrete Absprache, mit Aufträgen arbeiten.</p></div>
+<div class="stufe" data-step="2"><p class="nr">2</p><h3>Nachfassen</h3><p>Woran lag es, dass die Absprache nicht gehalten hat? Hemmt ihn ein Glaubenssatz oder eine Angst? „Wollen wir mal meine Variante ausprobieren?“</p></div>
+<div class="stufe drei3" data-step="3"><p class="nr">3</p><h3>Mentor dazu</h3><p>Gemeinsam in die Umsetzung, Deadline-Day mit klarem Ziel. Wird es nicht erreicht: Ausstellungsplan.</p></div>
+<div class="qrkarte" data-step="4"><div class="qrweiss"><img src="img/qr-ausstellungsplan.png" alt="QR-Code zum Leitfaden Ausstellungsplan" style="width:230px;height:230px;object-fit:contain"></div><p class="qrtitel">Ausstellungsplan</p><p class="qrsub">Leitfaden und Video zum Speichern</p></div>
+</div>
+<p class="fussnote unten">Zwischen den Stufen liegen mehr als drei Gespräche. Die Stufen sind der rote Faden, damit wir nicht monatelang rumeiern.</p>
+<aside>10 Minuten. Stufe 1, 2, 3 und zuletzt der QR-Code erscheinen per Klick nacheinander. Der QR-Code führt auf epicfinance.github.io/ausstellungsplan: Gesprächsleitfaden Ausstellungsplan und Abmeldung plus Riks Video zur Herleitung. Jeder soll ihn jetzt scannen und speichern.</aside>
+</section>
+
+<section id="abschluss" class="akzent">
+<p class="eyebrow">DEIN NÄCHSTER SCHRITT</p>
+<div class="abschlussfragen">
+<p>Welchem VP lässt du gerade etwas durchgehen?</p>
+<p class="zwei">Bis wann führst du das Gespräch der Stufe 1?</p>
+</div>
+<div class="timer unten" data-total="180"></div>
+<aside>5 Minuten. Klick startet den 3-Minuten-Countdown. Jeder schreibt Namen und Datum auf. Danach sagen es zwei, drei Teilnehmer laut in die Runde.</aside>
+</section>
+</div></div>
+<div id="hud"><a href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Agenda</a><span id="pos"></span><button id="bPrev" aria-label="Zurück">←</button><button id="bNext" aria-label="Weiter">→</button><button id="bNotes">Notizen</button><button id="bRef">Referentenansicht</button><button id="bFull">Vollbild</button><button id="bHelp">?</button></div>
+<div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
+<div id="notes" hidden></div>
+<div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
+<script src="engine.js"></script>
+</body>
+</html>
