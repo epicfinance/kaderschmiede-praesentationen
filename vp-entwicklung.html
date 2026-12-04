@@ -75,9 +75,12 @@ section.titel h1{font-size:250px}
 .drei.mitqr{grid-template-columns:1fr 1fr 1fr 320px;gap:32px}
 .mitqr .karte{padding:34px}
 .gross{max-width:1250px}
+.qrzeile{display:flex;gap:22px;align-items:center}
+.qrzeile .qrweiss{padding:8px}
+.qrzeile .qrurl{font-size:26px;color:var(--bone);font-weight:600;line-height:1.25}
 
 </style>
-<link rel="stylesheet" href="engine.css?v=20261204d">
+<link rel="stylesheet" href="engine.css?v=20261204e">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -135,11 +138,11 @@ section.titel h1{font-size:250px}
 <h2>Wie macht dein Direkter dasselbe?</h2>
 <div class="drei">
 <div class="karte" data-step="1"><h3>Skill-Checkliste</h3><p>Er füllt sie für seine eigenen Leute aus. Gleiche drei Kategorien, gleiche Regel: höchstens fünf Punkte.</p></div>
-<div class="karte" data-step="2"><h3>RikBot</h3><p>Hilft ihm beim Ausfüllen und beim Plan, wenn du nicht daneben sitzt.</p></div>
+<div class="karte" data-step="2"><h3>RikBot</h3><p>Hilft ihm beim Ausfüllen und beim Plan, wenn du nicht daneben sitzt.</p><div class="qrzeile unten"><div class="qrweiss"><img src="img/qr-rikbot.png" alt="QR-Code zu RikBot" style="width:150px;height:150px;display:block"></div><p class="qrurl">rikbot.<br>epicfinance.de</p></div></div>
 <div class="karte" data-step="3"><h3>Assistenz</h3><p>Die Termine gehen an die Assistenz. Du planst nicht für ihn, du sorgst dafür, dass es passiert.</p></div>
 </div>
 <div class="timer mini" data-total="900"></div>
-<aside>15 Minuten. Jeder schreibt auf, wann und wie er seinem Direkten das Vorgehen beibringt, und nutzt dafür selbst die Drei-Mal-Regel: einmal zusammen machen, dann er allein.</aside>
+<aside>15 Minuten. Jeder schreibt auf, wann und wie er seinem Direkten das Vorgehen beibringt, und nutzt dafür selbst die Drei-Mal-Regel: einmal zusammen machen, dann er allein. Der QR-Code auf der RikBot-Karte führt auf rikbot.epicfinance.de.</aside>
 </section>
 
 <section id="rollenspiel" class="dunkel">
@@ -164,6 +167,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261204d"></script>
+<script src="engine.js?v=20261204e"></script>
 </body>
 </html>
