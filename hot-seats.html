@@ -37,7 +37,7 @@ section.titel .regel{font-size:30px;color:var(--fog);max-width:820px}
 
 /* Ablauf: vier Phasen als Checkpoints */
 .ablauf h2{font-size:110px}
-.phasen{display:grid;grid-template-columns:4fr 6fr 7fr 3fr;gap:20px}
+.phasen{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .ph{background:var(--ink2);border-top:8px solid var(--rule);padding:28px 30px;display:flex;flex-direction:column;gap:14px;transition:background .3s,border-color .3s,opacity .3s}
 .ph .zeit{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:44px;line-height:1;color:var(--redhot);letter-spacing:1px}
 .ph h3{font-size:62px}
@@ -54,7 +54,7 @@ section.titel .regel{font-size:30px;color:var(--fog);max-width:820px}
 <section id="titel" class="titel">
 <p class="eyebrow">KADERSCHMIEDE · TAG 2</p>
 <h1>Hot Seat</h1>
-<p class="sub">Einer sitzt vorne. Alle anderen machen es ihm unbequem.</p>
+<p class="sub">Einer sitzt vorne. Alle helfen ihm, eine Lösung für sein Problem zu finden.</p>
 <p class="regel">20 Minuten pro Fall. Ehrlich, konkret, kein Schonprogramm.</p>
 <aside>Kurz erklären: Ein Teilnehmer bringt ein echtes Problem mit, die Runde arbeitet 20 Minuten daran. Es gibt vier feste Phasen, der Countdown auf der nächsten Folie zeigt, wo wir sind. Reihenfolge der Hot Seats ansagen. Rik moderiert und schreibt das Commitment mit, Alex und Sascha geben Gegenwind und wechseln sich ab, wer zuerst challengt.</aside>
 </section>
@@ -66,7 +66,7 @@ section.titel .regel{font-size:30px;color:var(--fog);max-width:820px}
 <div class="ph" data-phase="0"><p class="zeit">0–4 Min</p><h3>Problem schildern</h3><p>Der Hot Seat erzählt. Keiner unterbricht.</p></div>
 <div class="ph" data-phase="1"><p class="zeit">4–10 Min</p><h3>Nur Fragen</h3><p>Fragen stellen, verstehen. Keine Tipps, keine Geschichten.</p></div>
 <div class="ph" data-phase="2"><p class="zeit">10–17 Min</p><h3>Challenge</h3><p>Referenten und Gruppe geben Gegenwind. Klar, ruhig, auch unbequem.</p></div>
-<div class="ph" data-phase="3"><p class="zeit">17–20 Min</p><h3>Commit&shy;ment</h3><p>Was mache ich bis wann? Rik schreibt mit.</p></div>
+<div class="ph" data-phase="3"><p class="zeit">17–20 Min</p><h3>Commitment</h3><p>Was mache ich bis wann? Rik schreibt mit.</p></div>
 </div>
 <div class="timer unten" data-total="1200" data-split="240,600,1020" data-rounds="3" data-phases="Problem schildern|Nur Fragen, keine Tipps|Challenge|Commitment"></div>
 <aside>Jeder Klick startet einen Hot Seat mit 20 Minuten. Die aktive Phase leuchtet rot, bei jedem Checkpoint kommt ein Ton, am Ende drei. P pausiert, R startet die Runde neu. Phase 1: Wer unterbricht, wird gestoppt. Phase 2: Tipps sofort abwürgen, „als Frage bitte“. Phase 3: Alex und Sascha wechseln sich ab, wer zuerst challengt. Phase 4: Commitment mit Datum am Flipchart, sonst ist es keins. Danach Wechsel und für den nächsten Hot Seat klicken.</aside>
