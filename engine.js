@@ -170,7 +170,8 @@
     stage.style.transform = `translate(-50%, -50%) scale(${s})`;
   }
   function openAudience(){
-    const url = location.pathname + "?ansicht=publikum#" + (state.cur + 1);
+    const pq = new URLSearchParams(location.search); pq.set("ansicht", "publikum");
+    const url = location.pathname + "?" + pq.toString() + "#" + (state.cur + 1);
     let w = null;
     try { w = window.open(url, "praes-publikum", "popup,width=1280,height=720"); } catch {}
     document.getElementById("pvTabLink").href = url;
