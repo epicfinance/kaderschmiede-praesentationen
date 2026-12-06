@@ -79,8 +79,22 @@ section.titel h1{font-size:250px}
 .qrzeile .qrweiss{padding:8px}
 .qrzeile .qrurl{font-size:26px;color:var(--bone);font-weight:600;line-height:1.25}
 
+/* Terminplan */
+.tplan{display:grid;grid-template-columns:1fr 1.7fr 1.1fr;gap:32px;align-items:stretch}
+.tplan .karte{padding:34px;gap:16px}
+.tplan .tag{font-size:24px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--red)}
+.tplan .gr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:120px;line-height:.85;color:var(--white)}
+.tplan p{font-size:28px;color:var(--bone)}
+.tplan .titelvorlage{margin-top:auto;font-size:22px;color:var(--fog);border-top:2px solid var(--rule);padding-top:14px}
+.tplan .titelvorlage b{color:var(--white);font-size:26px}
+.ag,.out{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:16px}
+.ag li{display:grid;grid-template-columns:70px 1fr;gap:12px;font-size:27px;line-height:1.3;color:var(--bone)}
+.ag li span{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:44px;line-height:.9;color:var(--red)}
+.out li{font-size:28px;line-height:1.3;color:var(--bone);padding-left:40px;position:relative}
+.out li::before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:700}
+
 </style>
-<link rel="stylesheet" href="engine.css?v=20261206a">
+<link rel="stylesheet" href="engine.css?v=20261206b">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -117,24 +131,30 @@ section.titel h1{font-size:250px}
 </section>
 
 <section id="termin" class="dunkel">
-<p class="eyebrow">45–65 MIN · TERMIN UND KALENDER</p>
-<h2>In seinen Kalender</h2>
-<div class="liste">
-<p data-step="1"><b>Termin mit dem VP</b> in den nächsten 1–2 Wochen eintragen. Dort: Stand der 3–5 Skills besprechen, prüfen, abnehmen. Für jeden Punkt ein Plan mit Deadline.</p>
-<p data-step="2"><b>Was steht in meinem Kalender, das in seinen gehört?</b> Einplanen nach der Drei-Mal-Regel:</p>
+<p class="eyebrow">45–55 MIN · TERMIN EINTRAGEN</p>
+<h2>Ein Termin pro VP</h2>
+<div class="tplan">
+<div class="karte" data-step="1"><p class="tag">Dauer</p><p class="gr">60 Min</p><p>1:1, in den nächsten zwei Wochen.</p><p class="titelvorlage">Kalendertitel:<br><b>Skill-Check · Name VP</b></p></div>
+<div class="karte" data-step="2"><p class="tag">Agenda</p>
+<ol class="ag">
+<li><span>5′</span>Kurzer Stand: Was läuft, wo hakt es?</li>
+<li><span>35′</span>Die 3–5 Skills aus Kategorie 2 einzeln: zeigen lassen, prüfen, abnehmen oder nachschärfen</li>
+<li><span>15′</span>Für jeden offenen Skill: nächster Schritt und Deadline</li>
+<li><span>5′</span>Folgetermin eintragen</li>
+</ol></div>
+<div class="karte" data-step="3"><p class="tag">Output</p>
+<ul class="out">
+<li>Abgenommene Skills sind abgehakt</li>
+<li>Jeder offene Skill hat einen Plan mit Deadline</li>
+<li>Der Folgetermin steht im Kalender</li>
+</ul></div>
 </div>
-<div class="dreimal" data-step="2">
-<div class="dm"><p class="nr">1</p><p>Ich mache es, du schaust zu</p></div>
-<div class="dm"><p class="nr">2</p><p>Ich mache es, du schaust zu</p></div>
-<div class="dm"><p class="nr">3</p><p>Ich mache es, du schaust zu</p></div>
-<div class="dm du"><p class="nr">4</p><p>Ab jetzt machst du es selbst</p></div>
-</div>
-<div class="timer mini" data-total="1200"></div>
-<aside>20 Minuten. Erst der Termin, dann die Kalender-Frage, dann startet der Countdown oben rechts. Der Termin muss am Ende wirklich im Kalender stehen, nicht „mache ich nachher“. Täglich wiederkehrend? Zwei Wochen nebeneinander, dann wechseln. Selten? Ein Video aufnehmen.</aside>
+<div class="timer mini" data-total="600"></div>
+<aside>10 Minuten. Für jeden VP, den du eben in der Skill-Checkliste durchgegangen bist, jetzt einen Termin eintragen. Dauer, Agenda und Output per Klick, der nächste Klick startet den Countdown. Agenda und Output in die Terminbeschreibung kopieren. Der Termin muss am Ende wirklich im Kalender stehen, nicht „mache ich nachher“.</aside>
 </section>
 
 <section id="danndu" class="dunkel">
-<p class="eyebrow">65–80 MIN · DANN DU</p>
+<p class="eyebrow">55–70 MIN · DANN DU</p>
 <h2>Wie macht dein Direkter dasselbe?</h2>
 <div class="drei">
 <div class="karte" data-step="1"><h3>Skill-Checkliste</h3><p>Er füllt sie für seine eigenen Leute aus. Gleiche drei Kategorien, gleiche Regel: höchstens fünf Punkte.</p></div>
@@ -146,7 +166,7 @@ section.titel h1{font-size:250px}
 </section>
 
 <section id="rollenspiel" class="dunkel">
-<p class="eyebrow">80–100 MIN · ROLLENSPIEL IN PAAREN</p>
+<p class="eyebrow">70–90 MIN · ROLLENSPIEL IN PAAREN</p>
 <h2>Das Gespräch mit dem VP</h2>
 <div class="zwei">
 <div class="karte"><h3>FK</h3><p>Vereinbart den Plan mit seinem echten Direkten: 3–5 Skills, wie er sie lernt, Termin zur Abnahme. Mit seinen Zielen abgleichen, nicht verordnen. Am Ende sein Go holen.</p></div>
@@ -157,7 +177,7 @@ section.titel h1{font-size:250px}
 </section>
 
 <section id="abschluss" class="akzent">
-<p class="eyebrow">100–105 MIN · ABSCHLUSS</p>
+<p class="eyebrow">90–95 MIN · ABSCHLUSS</p>
 <p class="gross">Wann steht dein Termin mit dem VP?</p>
 <p class="sub unten" style="font-size:40px;color:var(--bone)">Datum laut sagen. Ohne Datum ist es kein Plan.</p>
 <aside>Jeder sagt reihum Name des Direkten und Datum des Termins. Wer noch keins hat, trägt es jetzt ein.</aside>
@@ -167,6 +187,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261206a"></script>
+<script src="engine.js?v=20261206b"></script>
 </body>
 </html>
