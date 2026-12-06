@@ -93,8 +93,13 @@ section.titel h1{font-size:250px}
 .out li{font-size:28px;line-height:1.3;color:var(--bone);padding-left:40px;position:relative}
 .out li::before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:700}
 
+/* Dann du */
+#danndu .lead{font-size:40px;color:var(--bone);margin:0 0 10px}
+.qrzwei .karte{gap:20px}
+.qrzwei .karte p{font-size:30px}
+
 </style>
-<link rel="stylesheet" href="engine.css?v=20261206b">
+<link rel="stylesheet" href="engine.css?v=20261206c">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -118,7 +123,7 @@ section.titel h1{font-size:250px}
 </section>
 
 <section id="checkliste" class="dunkel">
-<p class="eyebrow">10–45 MIN · SKILL-CHECKLISTE</p>
+<p class="eyebrow">10–40 MIN · SKILL-CHECKLISTE</p>
 <h2>Drei Kategorien</h2>
 <div class="drei mitqr">
 <div class="karte kat" data-step="1"><p class="nr">1</p><p class="tag">Abhaken</p><p class="was">Kann er sicher und macht er.</p></div>
@@ -126,12 +131,12 @@ section.titel h1{font-size:250px}
 <div class="karte kat" data-step="3"><p class="nr">3</p><p class="tag">Kommt später</p><p class="was">Kann er nicht, hat aber Zeit.</p><p>Termin in 3 Monaten blocken, dann das gleiche Spiel nochmal.</p></div>
 <div class="qrkarte" data-step="4"><div class="qrweiss"><img src="img/qr-skill-checkliste.png" alt="QR-Code Skill-Checkliste" style="width:230px;height:230px;display:block"></div><p class="qrtitel">Skill-Checkliste</p><p class="qrsub">Für alle ohne Cockpit-Zugang</p><p class="qrsub" style="font-size:18px">epicfinance.github.io/<br>skill-checkliste</p></div>
 </div>
-<div class="timer mini" data-total="2100"></div>
-<aside>35 Minuten Einzelarbeit. Kategorien und QR-Code per Klick, der nächste Klick startet den Countdown oben rechts. Wer Cockpit-Zugang hat, füllt die Skill-Checkliste dort aus, alle anderen über den QR-Code. Kategorie 2 ist das Herzstück: höchstens fünf Punkte, sonst passiert nichts. Referenten gehen rum und prüfen: Liegen die Karten vom Dienstag auf dem Tisch?</aside>
+<div class="timer mini" data-total="1800"></div>
+<aside>30 Minuten Einzelarbeit. Kategorien und QR-Code per Klick, der nächste Klick startet den Countdown oben rechts. Wer Cockpit-Zugang hat, füllt die Skill-Checkliste dort aus, alle anderen über den QR-Code. Kategorie 2 ist das Herzstück: höchstens fünf Punkte, sonst passiert nichts. Referenten gehen rum und prüfen: Liegen die Karten vom Dienstag auf dem Tisch?</aside>
 </section>
 
 <section id="termin" class="dunkel">
-<p class="eyebrow">45–55 MIN · TERMIN EINTRAGEN</p>
+<p class="eyebrow">40–50 MIN · TERMIN EINTRAGEN</p>
 <h2>Ein Termin pro VP</h2>
 <div class="tplan">
 <div class="karte" data-step="1"><p class="tag">Dauer</p><p class="gr">60 Min</p><p>1:1, in den nächsten zwei Wochen.</p><p class="titelvorlage">Kalendertitel:<br><b>Skill-Check · Name VP</b></p></div>
@@ -154,19 +159,18 @@ section.titel h1{font-size:250px}
 </section>
 
 <section id="danndu" class="dunkel">
-<p class="eyebrow">55–70 MIN · DANN DU</p>
-<h2>Wie macht dein Direkter dasselbe?</h2>
-<div class="drei">
-<div class="karte" data-step="1"><h3>Skill-Checkliste</h3><p>Er füllt sie für seine eigenen Leute aus. Gleiche drei Kategorien, gleiche Regel: höchstens fünf Punkte.</p></div>
-<div class="karte" data-step="2"><h3>RikBot</h3><p>Hilft ihm beim Ausfüllen und beim Plan, wenn du nicht daneben sitzt.</p><div class="qrzeile unten"><div class="qrweiss"><img src="img/qr-rikbot.png" alt="QR-Code zu RikBot" style="width:150px;height:150px;display:block"></div><p class="qrurl">rikbot.<br>epicfinance.de</p></div></div>
-<div class="karte" data-step="3"><h3>Assistenz</h3><p>Die Termine gehen an die Assistenz. Du planst nicht für ihn, du sorgst dafür, dass es passiert.</p></div>
+<p class="eyebrow">50–52 MIN · DANN DU</p>
+<h2>Dein Direkter führt schon ein Team?</h2>
+<p class="lead">Dann macht er mit seinen Leuten genau dasselbe.</p>
+<div class="zwei qrzwei">
+<div class="karte"><h3>Skill-Checkliste</h3><p>Zum Weitergeben. Gleiche drei Kategorien, höchstens fünf Punkte.</p><div class="qrzeile unten"><div class="qrweiss"><img src="img/qr-skill-checkliste.png" alt="QR-Code zur Skill-Checkliste" style="width:190px;height:190px;display:block"></div><p class="qrurl">epicfinance.github.io/<br>skill-checkliste</p></div></div>
+<div class="karte"><h3>RikBot</h3><p>Hilft ihm beim Ausfüllen und beim Plan, wenn du nicht daneben sitzt.</p><div class="qrzeile unten"><div class="qrweiss"><img src="img/qr-rikbot.png" alt="QR-Code zu RikBot" style="width:190px;height:190px;display:block"></div><p class="qrurl">rikbot.<br>epicfinance.de</p></div></div>
 </div>
-<div class="timer mini" data-total="900"></div>
-<aside>15 Minuten. Jeder schreibt auf, wann und wie er seinem Direkten das Vorgehen beibringt, und nutzt dafür selbst die Drei-Mal-Regel: einmal zusammen machen, dann er allein. Der QR-Code auf der RikBot-Karte führt auf rikbot.epicfinance.de.</aside>
+<aside>Nur kurz erwähnen, höchstens zwei Minuten, kein Countdown. Gilt für alle Direkten, die selbst schon Team führen: Sie adaptieren das Vorgehen mit der Skill-Checkliste und RikBot als Hilfe.</aside>
 </section>
 
 <section id="rollenspiel" class="dunkel">
-<p class="eyebrow">70–90 MIN · ROLLENSPIEL IN PAAREN</p>
+<p class="eyebrow">52–72 MIN · ROLLENSPIEL IN PAAREN</p>
 <h2>Das Gespräch mit dem VP</h2>
 <div class="zwei">
 <div class="karte"><h3>FK</h3><p>Vereinbart den Plan mit seinem echten Direkten: 3–5 Skills, wie er sie lernt, Termin zur Abnahme. Mit seinen Zielen abgleichen, nicht verordnen. Am Ende sein Go holen.</p></div>
@@ -177,7 +181,7 @@ section.titel h1{font-size:250px}
 </section>
 
 <section id="abschluss" class="akzent">
-<p class="eyebrow">90–95 MIN · ABSCHLUSS</p>
+<p class="eyebrow">72–75 MIN · ABSCHLUSS</p>
 <p class="gross">Wann steht dein Termin mit dem VP?</p>
 <p class="sub unten" style="font-size:40px;color:var(--bone)">Datum laut sagen. Ohne Datum ist es kein Plan.</p>
 <aside>Jeder sagt reihum Name des Direkten und Datum des Termins. Wer noch keins hat, trägt es jetzt ein.</aside>
@@ -187,6 +191,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261206b"></script>
+<script src="engine.js?v=20261206c"></script>
 </body>
 </html>
