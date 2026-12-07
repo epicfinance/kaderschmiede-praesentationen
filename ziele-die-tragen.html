@@ -82,8 +82,27 @@ section.titel h1{font-size:250px}
 .feedback p{font-size:32px;color:var(--bone)}
 .sparring h2{font-size:110px}
 
+/* Input vor der Einzelarbeit */
+.lead{font-size:40px;color:var(--bone);max-width:1500px}
+.zwei .karte .nr,.zeitstrahl .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:64px;line-height:.9;color:var(--redhot);text-transform:uppercase}
+.zwei .karte p.was{color:var(--white);font-size:36px;font-weight:600}
+.zwei .karte p{font-size:32px}
+#einwaende .zitat{font-size:38px;line-height:1.25;color:var(--white)}
+#einwaende .antwort{font-size:28px;color:var(--fog)}
+.agslot{display:flex;flex-direction:column;gap:18px}
+.agslot div{display:grid;grid-template-columns:120px 1fr;gap:30px;align-items:baseline;border-left:8px solid var(--red);padding:10px 0 10px 30px;background:var(--ink2)}
+.agslot b{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:64px;color:var(--redhot);line-height:1}
+.agslot p{font-size:36px;color:var(--white)}
+.agslot span{display:block;font-size:28px;color:var(--fog);margin-top:4px}
+.out{font-size:34px;color:var(--bone)}
+.out b{color:var(--redhot)}
+.zeitstrahl .karte p{color:var(--bone);font-size:32px}
+.zeitstrahl .karte.ziel{background:var(--red);border-top-color:var(--bone)}
+.zeitstrahl .karte.ziel .nr{color:var(--white)}
+.zeitstrahl .karte.ziel p{color:var(--white);font-size:40px;font-weight:600}
+
 </style>
-<link rel="stylesheet" href="engine.css?v=20261207a">
+<link rel="stylesheet" href="engine.css?v=20261207b">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -109,16 +128,65 @@ section.titel h1{font-size:250px}
 <aside>Die vier Punkte per Klick, dann der Ablauf. Das ist die Messlatte für alles, was jetzt kommt: Im Sparring wird genau das geprüft. Fehlt einer der vier Punkte, ist der Plan nicht wasserdicht.</aside>
 </section>
 
+<section id="fokus" class="dunkel">
+<p class="eyebrow">INPUT · FÜR WEN DU PLANST</p>
+<h2>Deine Fokus-Leute</h2>
+<p class="lead">Nicht dein ganzes Team. Nur die 2–3 Direkten, die du am Dienstag auf deine Karten geschrieben hast.</p>
+<div class="zwei">
+<div class="karte" data-step="1"><p class="nr">Karte 1</p><p class="was">Organigramm-Coaching, Teil 1</p><p>Name und Datum: Bis wann stellt er seinen nächsten VP ein?</p></div>
+<div class="karte" data-step="2"><p class="nr">Karte 2</p><p class="was">Organigramm-Coaching, Teil 2</p><p>Die 3–5 Dinge, die ihm gerade fehlen. Heute Mittag ist daraus die Skill-Checkliste geworden.</p></div>
+</div>
+<p class="fussnote unten" data-step="3">Beide Karten jetzt auf den Tisch.</p>
+<aside>Kurz halten, ca. 1 Minute. Wer seine Karten nicht mehr hat: die Namen aus der Skill-Checkliste von heute Mittag nehmen. Daniel Kuhlen war am Dienstag in Gruppe 1 und hat keine Karten. Er nimmt den Direkten, mit dem er heute Mittag gearbeitet hat, und noch einen zweiten.</aside>
+</section>
+
+<section id="einwaende" class="dunkel">
+<p class="eyebrow">INPUT · DIE DREI EINWÄNDE</p>
+<h2>„Ja, aber …“</h2>
+<div class="drei">
+<div class="karte" data-step="1"><p class="zitat">„Ich hab zu viele Direkte für einen Slot pro Woche.“</p><p class="antwort">Der feste Slot gilt nur für deine 2–3 Fokus-Leute, je 30 Minuten. Alle anderen laufen über das Controlling von gestern: Cockpit, Nachricht, Wiedervorlage.</p></div>
+<div class="karte" data-step="2"><p class="zitat">„Der will gar nicht.“</p><p class="antwort">Dann ist das dein erster Termin: Warum will er aufbauen, was hält ihn ab? Einwand oder Vorwand? Ist danach kein Motiv da, tauschst du ihn gegen einen anderen Direkten.</p></div>
+<div class="karte" data-step="3"><p class="zitat">„Der hängt voll im Umsatz.“</p><p class="antwort">Recruiting läuft über seine Kunden: Jeder bekommt AEC, Newcomer-Webinar oder Empfehlung gepitcht. Die ersten P1 terminierst du mit ihm. Wer nur verkauft, wird Profiberater, keine Führungskraft.</p></div>
+</div>
+<aside>Pro Einwand ein Klick, je ca. 1 Minute. Zu 1: Wer zehn Direkte hat, hat trotzdem nur 2–3 Fokus-Leute. Das sind 90 Minuten pro Woche, und die sind dein Wachstum im Q1. Zu 2: Rückgriff auf Alex von heute Morgen. Nicht um einen Direkten herum planen, der nicht will. Das Motiv-Gespräch wird sein erster Checkpoint. Zu 3: Rückgriff auf gestern früh, Brainstorming 3×3: Wer selbst einstellt, wird nicht zum Profiberater. Umsatz und Recruiting schließen sich nicht aus, die Kunden sind die Potenziale.</aside>
+</section>
+
+<section id="slot" class="dunkel">
+<p class="eyebrow">INPUT · DER CONTROLLING-SLOT</p>
+<h2>30 Minuten, jede Woche</h2>
+<div class="agslot">
+<div data-step="1"><b>5′</b><p><strong>Zahlen</strong><span>B1 und P1 der Woche im Cockpit. Ziel erreicht?</span></p></div>
+<div data-step="2"><b>10′</b><p><strong>Wachstumspipeline</strong><span>Welche P1 und AEC liefen? Wo steht jeder PP?</span></p></div>
+<div data-step="3"><b>10′</b><p><strong>Potenzialliste</strong><span>Neue Namen, nächster Schritt je Name. P1 für nächste Woche zusammen terminieren.</span></p></div>
+<div data-step="4"><b>5′</b><p><strong>Ein Skill</strong><span>Einen Punkt aus der Skill-Checkliste: Stand, nächster Schritt.</span></p></div>
+</div>
+<p class="out unten" data-step="5"><b>Output:</b> Die P1-Termine für nächste Woche stehen im Kalender.</p>
+<aside>Agenda per Klick. Wichtig: Der Slot ist kein Umsatz-Meeting. Umsatz sind nur die ersten 5 Minuten, der Rest ist Wachstum. Wachstumspipeline im Cockpit unter Auswertungen. Gleicher Wochentag, gleiche Uhrzeit, als Serie, damit er nicht jede Woche neu verhandelt wird.</aside>
+</section>
+
+<section id="checkpoints" class="dunkel">
+<p class="eyebrow">INPUT · CHECKPOINTS</p>
+<h2>Zahl plus Datum</h2>
+<p class="lead">Ein Checkpoint ist etwas, das du zählen kannst. „Läuft gut“ ist keiner.</p>
+<div class="drei zeitstrahl">
+<div class="karte" data-step="1"><p class="nr">Ende Januar</p><p>Potenzialliste mit 20 Namen, jeder mit nächstem Schritt</p><p>4 P1 gelaufen</p></div>
+<div class="karte" data-step="2"><p class="nr">Ende Februar</p><p>2 PPs im Prozess, AEC gemacht</p><p>Erster neuer VP eingestellt</p></div>
+<div class="karte ziel" data-step="3"><p class="nr">31. März</p><p>Er hat 2 neue Direkte.</p></div>
+</div>
+<p class="fussnote unten" data-step="4">Verpasst er Ende Januar, weißt du es im Februar. Nicht erst am 31.03.</p>
+<aside>Beispiel für einen Fokus-Direkten mit dem Ziel „2 neue Direkte bis 31.03.“. Die Zahlen sind Beispiele: Jeder rechnet sein Ziel rückwärts. Was muss Ende Februar stehen, damit der 31.03. klappt? Und was Ende Januar, damit Ende Februar klappt? Wer am Dienstag „Der will gar nicht“ notiert hat: Sein erster Checkpoint ist das Motiv-Gespräch, mit Datum.</aside>
+</section>
+
 <section id="plan" class="dunkel">
 <p class="eyebrow">EINZELARBEIT</p>
 <h2>Direkter für Direkter</h2>
 <div class="liste">
-<p data-step="1"><b>Wie viele Direkte hat er am 31.03.?</b><span>Startpunkt: die Fokus-Karten vom Dienstag. Eine Zahl pro Name.</span></p>
-<p data-step="2"><b>Wann ist dein Controlling-Slot mit ihm?</b><span>Wochentag und Uhrzeit. Jetzt als Serie in den Kalender, nicht nachher.</span></p>
-<p data-step="3"><b>Welche Checkpoints?</b><span>Was muss Ende Januar und Ende Februar stehen, damit der 31.03. klappt?</span></p>
+<p data-step="1"><b>Wie viele Direkte hat er am 31.03.?</b><span>Für jeden Fokus-Direkten eine Zahl.</span></p>
+<p data-step="2"><b>Wann ist dein Controlling-Slot mit ihm?</b><span>30 Minuten, Wochentag und Uhrzeit. Jetzt als Serie in den Kalender, nicht nachher.</span></p>
+<p data-step="3"><b>Welche Checkpoints?</b><span>Rückwärts rechnen: Was muss Ende Februar stehen, was Ende Januar? Zahl plus Datum.</span></p>
 </div>
-<div class="timer mini" data-total="1800"></div>
-<aside>30 Minuten Einzelarbeit. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
+<div class="timer mini" data-total="1500"></div>
+<aside>25 Minuten Einzelarbeit (5 Minuten gingen an den Input davor). Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
 </section>
 
 <section id="pitch" class="dunkel">
@@ -173,6 +241,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261207a"></script>
+<script src="engine.js?v=20261207b"></script>
 </body>
 </html>
