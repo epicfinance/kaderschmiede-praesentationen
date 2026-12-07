@@ -57,7 +57,7 @@ section.titel h1{font-size:250px}
 .vier .karte{padding:34px}
 .vier .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:100px;line-height:.85;color:var(--red)}
 .vier .karte p.was{color:var(--white);font-size:34px;font-weight:600;line-height:1.2}
-.ablaufleiste{display:grid;grid-template-columns:30fr 20fr 30fr 10fr;gap:8px}
+.ablaufleiste{display:grid;grid-template-columns:7fr 30fr 20fr 30fr 7fr;gap:8px}
 .ablaufleiste div{background:var(--ink2);border-top:6px solid var(--red);padding:14px 18px;font-size:24px;color:var(--bone);white-space:nowrap;overflow:hidden}
 .ablaufleiste b{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:36px;color:var(--white);margin-right:10px}
 
@@ -100,9 +100,11 @@ section.titel h1{font-size:250px}
 .zeitstrahl .karte.ziel{background:var(--red);border-top-color:var(--bone)}
 .zeitstrahl .karte.ziel .nr{color:var(--white)}
 .zeitstrahl .karte.ziel p{color:var(--white);font-size:40px;font-weight:600}
+#pitch .lead b{color:var(--white)}
+#pitch h2{font-size:120px}
 
 </style>
-<link rel="stylesheet" href="engine.css?v=20261207b">
+<link rel="stylesheet" href="engine.css?v=20261207d">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -120,10 +122,10 @@ section.titel h1{font-size:250px}
 <div class="karte" data-step="1"><p class="nr">1</p><p class="was">Eine Zahl je Direktem</p><p>Wie viele Direkte hat er am 31.03.? Kein „ein paar“.</p></div>
 <div class="karte" data-step="2"><p class="nr">2</p><p class="was">Ein fester Controlling-Slot</p><p>Jede Woche, gleicher Tag, steht im Kalender.</p></div>
 <div class="karte" data-step="3"><p class="nr">3</p><p class="was">Checkpoints mit Datum</p><p>Woran merkst du im Januar, dass du on track bist?</p></div>
-<div class="karte" data-step="4"><p class="nr">4</p><p class="was">Ein Sparringspartner</p><p>Einer aus der Runde, der nachfragt.</p></div>
+<div class="karte" data-step="4"><p class="nr">4</p><p class="was">Ein Sparringspartner</p><p>Einer aus der Runde, der im Q1 nachfragt.</p></div>
 </div>
 <div class="ablaufleiste unten" data-step="5">
-<div><b>30′</b>Plan bauen</div><div><b>20′</b>Pitch</div><div><b>30′</b>Sparring</div><div><b>10′</b>Fest</div>
+<div><b>5′</b>Input</div><div><b>30′</b>Plan bauen</div><div><b>20′</b>Pitch</div><div><b>30′</b>Sparring</div><div><b>5′</b>Fest</div>
 </div>
 <aside>Die vier Punkte per Klick, dann der Ablauf. Das ist die Messlatte für alles, was jetzt kommt: Im Sparring wird genau das geprüft. Fehlt einer der vier Punkte, ist der Plan nicht wasserdicht.</aside>
 </section>
@@ -185,22 +187,23 @@ section.titel h1{font-size:250px}
 <p data-step="2"><b>Wann ist dein Controlling-Slot mit ihm?</b><span>30 Minuten, Wochentag und Uhrzeit. Jetzt als Serie in den Kalender, nicht nachher.</span></p>
 <p data-step="3"><b>Welche Checkpoints?</b><span>Rückwärts rechnen: Was muss Ende Februar stehen, was Ende Januar? Zahl plus Datum.</span></p>
 </div>
-<div class="timer mini" data-total="1500"></div>
-<aside>25 Minuten Einzelarbeit (5 Minuten gingen an den Input davor). Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
+<div class="timer mini" data-total="1800"></div>
+<aside>30 Minuten Einzelarbeit. Der Input davor bekommt die 5 Minuten, die beim Festmachen frei werden. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
 </section>
 
 <section id="pitch" class="dunkel">
 <p class="eyebrow">2-MINUTEN-PITCH</p>
-<h2>Dein Top-Ziel in zwei Minuten</h2>
+<h2>Dein 3×3 in zwei Minuten</h2>
+<p class="lead">Dein Top-Ziel ist die Summe deiner Einzelarbeit, in einem Satz: <b>„Am 31.03. haben meine Fokus-Leute zusammen X neue Direkte.“</b></p>
 <div class="fuenf">
-<div class="karte" data-step="1"><p class="nr">1</p><p class="frage">Wo stehst du?</p><p>Heute, in Zahlen.</p></div>
-<div class="karte" data-step="1"><p class="nr">2</p><p class="frage">Wo willst du hin?</p><p>Am 31.03.</p></div>
-<div class="karte" data-step="1"><p class="nr">3</p><p class="frage">Warum?</p><p>Dein Grund, nicht der von der Folie.</p></div>
-<div class="karte" data-step="1"><p class="nr">4</p><p class="frage">Was steht im Weg?</p><p>Ehrlich.</p></div>
-<div class="karte" data-step="1"><p class="nr">5</p><p class="frage">Wie ist dein Plan?</p><p>Zahl, Slot, Checkpoints.</p></div>
+<div class="karte" data-step="1"><p class="nr">1</p><p class="frage">Wo stehst du?</p><p>Wie viele deiner Direkten stellen heute selbst ein?</p></div>
+<div class="karte" data-step="1"><p class="nr">2</p><p class="frage">Wo willst du hin?</p><p>Dein Satz von oben, mit Zahl.</p></div>
+<div class="karte" data-step="1"><p class="nr">3</p><p class="frage">Warum?</p><p>Warum für dich, warum für deine Leute?</p></div>
+<div class="karte" data-step="1"><p class="nr">4</p><p class="frage">Was steht im Weg?</p><p>Der größte Engpass. Ehrlich.</p></div>
+<div class="karte" data-step="1"><p class="nr">5</p><p class="frage">Wie ist dein Plan?</p><p>Fokus-Leute, Slot, Checkpoints. Von eben.</p></div>
 </div>
 <div class="timer mini" data-total="1200"></div>
-<aside>20 Minuten. Die fünf Fragen erscheinen mit einem Klick, der nächste startet den Countdown. Jeder schreibt seinen Pitch auf und übt ihn einmal halblaut mit Stoppuhr am Handy: Zwei Minuten sind kurz. Frage 5 ist der Plan von eben, nicht neu erfinden.</aside>
+<aside>Hier kommt nichts Neues dazu. Der Pitch verdichtet die Einzelarbeit auf zwei Minuten, damit die anderen im Sparring prüfen können, ob der Plan hält. Das Top-Ziel ist das 3×3 für Q1: die Zahlen der Fokus-Karten zusammengezählt. Zu 1: die Zahl aus dem Organigramm vom Dienstag. Zu 3: nicht die Gründe vom Flipchart wiederholen, sondern den eigenen. Zu 4: Motiv, Potenziale, Zeit, oder man selbst. Zu 5: genau die drei Punkte aus der Einzelarbeit. 20 Minuten: Pitch aufschreiben und einmal halblaut mit Stoppuhr am Handy üben, zwei Minuten sind kurz.</aside>
 </section>
 
 <section id="sparring" class="dunkel sparring">
@@ -223,11 +226,11 @@ section.titel h1{font-size:250px}
 <p class="eyebrow">FESTMACHEN</p>
 <h2>Bevor du den Raum verlässt</h2>
 <div class="liste">
-<p data-step="1"><b>Sparringspartner festlegen.</b><span>Einer aus der Runde, für ganz Q1.</span></p>
+<p data-step="1"><b>Sparringspartner festlegen.</b><span>Für ganz Q1. Interne mit Internen, Externe mit Externen.</span></p>
 <p data-step="2"><b>Ersten Checkpoint gemeinsam in den Kalender.</b><span>Jetzt, beide am Handy, mit Einladung.</span></p>
 </div>
-<div class="timer mini" data-total="600"></div>
-<aside>10 Minuten. Paare finden, Termin eintragen. Referenten prüfen: Hat jeder einen Partner? Ist die Einladung wirklich raus? Danach direkt weiter zu Feedback und Ende.</aside>
+<div class="timer mini" data-total="300"></div>
+<aside>5 Minuten. Am einfachsten nimmt man jemanden aus einer der beiden Sparring-Runden, der den Pitch schon kennt. Die Externen (Heimbruch, Labusch, Stipp) bilden untereinander Paare oder einen Dreier: Sie kennen die Zahlen und das Cockpit der Internen nicht und sitzen in einer ähnlichen Lage. Referenten prüfen: Hat jeder einen Partner? Ist die Einladung wirklich raus? Danach direkt weiter zu Feedback und Ende.</aside>
 </section>
 
 <section id="abschluss" class="akzent">
@@ -241,6 +244,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261207b"></script>
+<script src="engine.js?v=20261207d"></script>
 </body>
 </html>
