@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Ziele, die tragen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap">
+<style>
+/* Stornofabrik CI wie die anderen Kaderschmiede-Decks: fast schwarz, ein Signature-Rot. Display Dharma Gothic E in Versalien, Fließtext Work Sans. */
+:root{
+  --black:#0A0A0A; --ink:#161616; --ink2:#1F1F1F; --rule:#2A2A2A;
+  --white:#FFFFFF; --bone:#F5F2EE; --fog:#BFBFBF; --fog2:#8A8A8A;
+  --red:#B71C1C; --redhot:#E04848;
+}
+body{font-family:'Work Sans',Arial,sans-serif;color:var(--white)}
+section{padding:128px;background:var(--ink);color:var(--white);display:flex;flex-direction:column;gap:40px}
+section.dunkel{background:var(--black);color:var(--white)}
+section.akzent{background:radial-gradient(ellipse at center,#B71C1C 0%,#7F1212 55%,#4A0A0A 85%,#0A0A0A 100%);color:var(--white)}
+h1,h2,h3{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:1px}
+h1{font-size:220px;line-height:.86}
+h2{font-size:130px;line-height:.9}
+h3{font-size:64px;line-height:.95}
+p{font-size:34px;line-height:1.35;margin:0}
+.eyebrow{font-size:26px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:var(--redhot)}
+.akzent .eyebrow{color:var(--bone)}
+.leise{color:var(--fog)}
+.unten{margin-top:auto}
+.akzent .unten{color:var(--bone)}
+.karte{background:var(--ink2);border-top:8px solid var(--red);padding:40px;display:flex;flex-direction:column;gap:18px}
+.karte h3{color:var(--white);font-size:76px}
+.karte p{color:var(--fog);font-size:30px;line-height:1.35}
+.karte .zitat{color:var(--bone);font-style:italic}
+.qrkarte{background:var(--ink2);border-top:8px solid var(--red);padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.qrweiss{background:var(--white);padding:10px}
+.qrkarte .qrtitel{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:56px;font-weight:700;line-height:.95;text-transform:uppercase;color:var(--white);text-align:center}
+.qrkarte .qrsub{font-size:24px;line-height:1.3;color:var(--fog);text-align:center}
+.fussnote{font-size:26px;color:var(--fog2)}
+.drei{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.zeitmarke{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:44px;color:var(--redhot);letter-spacing:1px}
+
+/* Titel */
+section.titel{justify-content:center}
+section.titel h1{font-size:250px}
+.titel .sub{font-size:44px;color:var(--bone);max-width:1300px}
+
+.liste{display:flex;flex-direction:column;gap:26px}
+.liste p{font-size:40px;color:var(--bone);border-left:8px solid var(--red);padding-left:30px}
+.liste p b{color:var(--white)}
+.liste p span{display:block;font-size:28px;color:var(--fog);margin-top:6px}
+.gross{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:170px;line-height:.88;text-transform:uppercase;margin:0;max-width:1400px}
+
+/* Am Ende hast du */
+.vier{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.vier .karte{padding:34px}
+.vier .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:100px;line-height:.85;color:var(--red)}
+.vier .karte p.was{color:var(--white);font-size:34px;font-weight:600;line-height:1.2}
+.ablaufleiste{display:grid;grid-template-columns:30fr 20fr 30fr 10fr;gap:8px}
+.ablaufleiste div{background:var(--ink2);border-top:6px solid var(--red);padding:14px 18px;font-size:24px;color:var(--bone);white-space:nowrap;overflow:hidden}
+.ablaufleiste b{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:36px;color:var(--white);margin-right:10px}
+
+/* Pitch: fünf Fragen */
+.fuenf{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.fuenf .karte{padding:30px}
+.fuenf .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:90px;line-height:.85;color:var(--red)}
+.fuenf .karte p.frage{color:var(--white);font-size:36px;font-weight:600;line-height:1.15}
+
+/* Sparring: sechs Phasen */
+.phasen{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.ph{background:var(--ink2);border-top:8px solid var(--rule);padding:22px 22px;display:flex;flex-direction:column;gap:8px;transition:background .3s,border-color .3s,opacity .3s}
+.ph .zeit{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:38px;line-height:1;color:var(--redhot)}
+.ph h3{font-size:54px}
+.ph p{font-size:24px;line-height:1.3;color:var(--fog)}
+.ph.fb{border-top-color:#444}
+.ph.jetzt{background:var(--red);border-top-color:var(--bone)}
+.ph.jetzt .zeit,.ph.jetzt p{color:var(--bone)}
+.ph.vorbei{opacity:.35}
+.feedback{display:flex;gap:40px;align-items:baseline;flex-wrap:wrap}
+.feedback .lbl{font-size:24px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--redhot)}
+.feedback p{font-size:32px;color:var(--bone)}
+.sparring h2{font-size:110px}
+
+</style>
+<link rel="stylesheet" href="engine.css?v=20261207a">
+</head>
+<body>
+<div id="viewport"><div id="stage" class="stage">
+<section id="titel" class="titel akzent">
+<p class="eyebrow">KADERSCHMIEDE · TAG 2</p>
+<h1>Ziele, die tragen</h1>
+<p class="sub">Dein 3×3-Plan für Q1. Jeder geht mit einem Plan raus, der hält, auch wenn jemand nachbohrt.</p>
+<aside>90 Minuten, vier Schritte: Plan bauen, Pitch schärfen, Sparring, festmachen. Grundlage ist alles von den zwei Tagen: Fokus-Karten vom Dienstag, Entwicklungsplan von eben, Antworten aus dem Controlling. Alles auf den Tisch.</aside>
+</section>
+
+<section id="ziel" class="dunkel">
+<p class="eyebrow">DAS ZIEL</p>
+<h2>Wasserdicht heißt</h2>
+<div class="vier">
+<div class="karte" data-step="1"><p class="nr">1</p><p class="was">Eine Zahl je Direktem</p><p>Wie viele Direkte hat er am 31.03.? Kein „ein paar“.</p></div>
+<div class="karte" data-step="2"><p class="nr">2</p><p class="was">Ein fester Controlling-Slot</p><p>Jede Woche, gleicher Tag, steht im Kalender.</p></div>
+<div class="karte" data-step="3"><p class="nr">3</p><p class="was">Checkpoints mit Datum</p><p>Woran merkst du im Januar, dass du on track bist?</p></div>
+<div class="karte" data-step="4"><p class="nr">4</p><p class="was">Ein Sparringspartner</p><p>Einer aus der Runde, der nachfragt.</p></div>
+</div>
+<div class="ablaufleiste unten" data-step="5">
+<div><b>30′</b>Plan bauen</div><div><b>20′</b>Pitch</div><div><b>30′</b>Sparring</div><div><b>10′</b>Fest</div>
+</div>
+<aside>Die vier Punkte per Klick, dann der Ablauf. Das ist die Messlatte für alles, was jetzt kommt: Im Sparring wird genau das geprüft. Fehlt einer der vier Punkte, ist der Plan nicht wasserdicht.</aside>
+</section>
+
+<section id="plan" class="dunkel">
+<p class="eyebrow">EINZELARBEIT</p>
+<h2>Direkter für Direkter</h2>
+<div class="liste">
+<p data-step="1"><b>Wie viele Direkte hat er am 31.03.?</b><span>Startpunkt: die Fokus-Karten vom Dienstag. Eine Zahl pro Name.</span></p>
+<p data-step="2"><b>Wann ist dein Controlling-Slot mit ihm?</b><span>Wochentag und Uhrzeit. Jetzt als Serie in den Kalender, nicht nachher.</span></p>
+<p data-step="3"><b>Welche Checkpoints?</b><span>Was muss Ende Januar und Ende Februar stehen, damit der 31.03. klappt?</span></p>
+</div>
+<div class="timer mini" data-total="1800"></div>
+<aside>30 Minuten Einzelarbeit. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
+</section>
+
+<section id="pitch" class="dunkel">
+<p class="eyebrow">2-MINUTEN-PITCH</p>
+<h2>Dein Top-Ziel in zwei Minuten</h2>
+<div class="fuenf">
+<div class="karte" data-step="1"><p class="nr">1</p><p class="frage">Wo stehst du?</p><p>Heute, in Zahlen.</p></div>
+<div class="karte" data-step="1"><p class="nr">2</p><p class="frage">Wo willst du hin?</p><p>Am 31.03.</p></div>
+<div class="karte" data-step="1"><p class="nr">3</p><p class="frage">Warum?</p><p>Dein Grund, nicht der von der Folie.</p></div>
+<div class="karte" data-step="1"><p class="nr">4</p><p class="frage">Was steht im Weg?</p><p>Ehrlich.</p></div>
+<div class="karte" data-step="1"><p class="nr">5</p><p class="frage">Wie ist dein Plan?</p><p>Zahl, Slot, Checkpoints.</p></div>
+</div>
+<div class="timer mini" data-total="1200"></div>
+<aside>20 Minuten. Die fünf Fragen erscheinen mit einem Klick, der nächste startet den Countdown. Jeder schreibt seinen Pitch auf und übt ihn einmal halblaut mit Stoppuhr am Handy: Zwei Minuten sind kurz. Frage 5 ist der Plan von eben, nicht neu erfinden.</aside>
+</section>
+
+<section id="sparring" class="dunkel sparring">
+<p class="eyebrow">SPARRING IN DREIERN · 2 RUNDEN</p>
+<h2>Pitch, dann Gegenwind</h2>
+<div class="phasen">
+<div class="ph" data-phase="0"><p class="zeit">2 Min</p><h3>A pitcht</h3><p>Keiner unterbricht.</p></div>
+<div class="ph fb" data-phase="1"><p class="zeit">3 Min</p><h3>Feedback</h3><p>B und C an A.</p></div>
+<div class="ph" data-phase="2"><p class="zeit">2 Min</p><h3>B pitcht</h3><p>Keiner unterbricht.</p></div>
+<div class="ph fb" data-phase="3"><p class="zeit">3 Min</p><h3>Feedback</h3><p>A und C an B.</p></div>
+<div class="ph" data-phase="4"><p class="zeit">2 Min</p><h3>C pitcht</h3><p>Keiner unterbricht.</p></div>
+<div class="ph fb" data-phase="5"><p class="zeit">3 Min</p><h3>Feedback</h3><p>A und B an C.</p></div>
+</div>
+<div class="feedback"><p class="lbl">Feedback</p><p>Ist das Ziel klar? Ist der Plan glaubwürdig? Wo ist er nicht wasserdicht?</p></div>
+<div class="timer unten" data-total="900" data-split="120,300,420,600,720" data-rounds="2" data-phases="A pitcht|Feedback an A|B pitcht|Feedback an B|C pitcht|Feedback an C"></div>
+<aside>Zwei Runden à 15 Minuten. Jeder Klick startet eine Runde, die aktive Phase leuchtet rot, bei jedem Wechsel kommt ein Ton. Nach Runde 1: neue Dreier bilden und mit dem geschärften Pitch nochmal. Feedback heißt Gegenwind, nicht Lob. Prüfen gegen die vier Punkte: Zahl je Direktem, Controlling-Slot, Checkpoints, Sparringspartner. Referenten begleiten je eine Dreiergruppe und geben als Erste Feedback.</aside>
+</section>
+
+<section id="fest" class="dunkel">
+<p class="eyebrow">FESTMACHEN</p>
+<h2>Bevor du den Raum verlässt</h2>
+<div class="liste">
+<p data-step="1"><b>Sparringspartner festlegen.</b><span>Einer aus der Runde, für ganz Q1.</span></p>
+<p data-step="2"><b>Ersten Checkpoint gemeinsam in den Kalender.</b><span>Jetzt, beide am Handy, mit Einladung.</span></p>
+</div>
+<div class="timer mini" data-total="600"></div>
+<aside>10 Minuten. Paare finden, Termin eintragen. Referenten prüfen: Hat jeder einen Partner? Ist die Einladung wirklich raus? Danach direkt weiter zu Feedback und Ende.</aside>
+</section>
+
+<section id="abschluss" class="akzent">
+<p class="eyebrow">ABSCHLUSS</p>
+<p class="gross">Wer fragt dich am 31.03. nach deiner Zahl?</p>
+<p class="sub unten" style="font-size:40px;color:var(--bone)">Name sagen. Wenn keiner fragt, ist es kein Plan.</p>
+<aside>Reihum: Name des Sparringspartners und Datum des ersten Checkpoints. Dann Übergang zu Feedback und Ende.</aside>
+</section>
+</div></div>
+<div id="hud"><a href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Agenda</a><span id="pos"></span><button id="bPrev" aria-label="Zurück">←</button><button id="bNext" aria-label="Weiter">→</button><button id="bNotes">Notizen</button><button id="bRef">Referentenansicht</button><button id="bFull">Vollbild</button><button id="bHelp">?</button></div>
+<div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
+<div id="notes" hidden></div>
+<div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
+<script src="engine.js?v=20261207a"></script>
+</body>
+</html>
