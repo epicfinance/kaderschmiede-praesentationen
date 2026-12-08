@@ -102,9 +102,17 @@ section.titel h1{font-size:250px}
 .zeitstrahl .karte.ziel p{color:var(--white);font-size:40px;font-weight:600}
 #pitch .lead b{color:var(--white)}
 #pitch h2{font-size:120px}
+/* Pitch im Takt: Ergebniszeile je Frage */
+#pitch .ph h3{font-size:46px}
+#pitch .ph p{font-size:23px}
+#pitch .ph p.erg{margin-top:auto;color:var(--bone);font-weight:600;font-size:22px;border-top:1px solid #3a3a3a;padding-top:10px}
+#pitch .ph.jetzt p.erg{border-top-color:var(--bone)}
+#pitch{padding-top:96px;gap:30px}
+#pitch h2{font-size:92px}
+#pitch .ph h3{font-size:42px}
 
 </style>
-<link rel="stylesheet" href="engine.css?v=20261208c">
+<link rel="stylesheet" href="engine.css?v=20261208d">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -191,19 +199,19 @@ section.titel h1{font-size:250px}
 <aside>20 Minuten Einzelarbeit. Kürzer als früher geplant, weil Fokus-Leute, Datum und Lücken schon vom Dienstag auf den Karten stehen: Hier wird nichts neu aufgenommen, nur aus der Ist-Aufnahme ein Plan gemacht. Die gewonnenen 10 Minuten gehen ins Sparring. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
 </section>
 
-<section id="pitch" class="dunkel">
-<p class="eyebrow">2-MINUTEN-PITCH</p>
+<section id="pitch" class="dunkel sparring">
+<p class="eyebrow">2-MINUTEN-PITCH · 20 MIN IM TAKT</p>
 <h2>Dein 3×3 in zwei Minuten</h2>
-<p class="lead">Dein Top-Ziel ist die Summe deiner Einzelarbeit, in einem Satz: <b>„Am 31.03. haben meine Fokus-Leute zusammen X neue Direkte.“</b></p>
-<div class="fuenf">
-<div class="karte" data-step="1"><p class="nr">1</p><p class="frage">Wo stehst du?</p><p>Wie viele deiner Direkten stellen heute selbst ein?</p></div>
-<div class="karte" data-step="1"><p class="nr">2</p><p class="frage">Wo willst du hin?</p><p>Dein Satz von oben, mit Zahl.</p></div>
-<div class="karte" data-step="1"><p class="nr">3</p><p class="frage">Warum?</p><p>Warum für dich, warum für deine Leute?</p></div>
-<div class="karte" data-step="1"><p class="nr">4</p><p class="frage">Was steht im Weg?</p><p>Der größte Engpass. Ehrlich.</p></div>
-<div class="karte" data-step="1"><p class="nr">5</p><p class="frage">Wie ist dein Plan?</p><p>Fokus-Leute, Slot, Checkpoints. Von eben.</p></div>
+<div class="phasen">
+<div class="ph" data-phase="0"><p class="zeit">3 Min</p><h3>1 · Wo stehst du?</h3><p>Wie viele deiner Direkten stellen heute selbst ein? Wer hat zuletzt eingestellt, und wann?</p><p class="erg">Eine Zahl, ein Name.</p></div>
+<div class="ph" data-phase="1"><p class="zeit">3 Min</p><h3>2 · Wo willst du hin?</h3><p>„Am 31.03. haben meine Fokus-Leute zusammen X neue Direkte.“ X ist die Summe aus deinem Plan.</p><p class="erg">Dein Satz, mit Zahl.</p></div>
+<div class="ph" data-phase="2"><p class="zeit">4 Min</p><h3>3 · Warum?</h3><p>Was ändert sich für dich, wenn es klappt? Und für deine Fokus-Leute? Ein Bild, kein „mehr Wachstum“.</p><p class="erg">Ein Satz für dich, einer für sie.</p></div>
+<div class="ph" data-phase="3"><p class="zeit">4 Min</p><h3>4 · Was steht im Weg?</h3><p>Woran scheitert es, wenn du nichts änderst: Motiv, Potenziale, Terminierung, Zeit oder du selbst? Woran merkst du es zuerst?</p><p class="erg">Ein Engpass. Ehrlich.</p></div>
+<div class="ph" data-phase="4"><p class="zeit">3 Min</p><h3>5 · Wie ist dein Plan?</h3><p>Dein Slot mit Tag und Uhrzeit. Dein erster Checkpoint mit Datum. Was du in den nächsten 7 Tagen tust.</p><p class="erg">Drei Sätze.</p></div>
+<div class="ph fb" data-phase="5"><p class="zeit">3 Min</p><h3>Laut üben</h3><p>Einmal halblaut, Stoppuhr am Handy. Über zwei Minuten? Kürzen, nicht schneller reden.</p><p class="erg">Pitch steht.</p></div>
 </div>
-<div class="timer mini" data-total="1200"></div>
-<aside>Hier kommt nichts Neues dazu. Der Pitch verdichtet die Einzelarbeit auf zwei Minuten, damit die anderen im Sparring prüfen können, ob der Plan hält. Das Top-Ziel ist das 3×3 für Q1: die Zahlen der Fokus-Karten zusammengezählt. Zu 1: die Zahl aus dem Organigramm vom Dienstag. Zu 3: nicht die Gründe vom Flipchart wiederholen, sondern den eigenen. Zu 4: Motiv, Potenziale, Zeit, oder man selbst. Zu 5: genau die drei Punkte aus der Einzelarbeit. 20 Minuten: Pitch aufschreiben und einmal halblaut mit Stoppuhr am Handy üben, zwei Minuten sind kurz.</aside>
+<div class="timer unten" data-total="1200" data-split="180,360,600,840,1020" data-phases="1 · Wo stehst du?|2 · Wo willst du hin?|3 · Warum?|4 · Was steht im Weg?|5 · Wie ist dein Plan?|Laut üben"></div>
+<aside>Eine Frage nach der anderen, jede mit eigenem Zeitfenster. Der Klick startet den Countdown, die aktive Frage leuchtet rot, beim Wechsel kommt ein Ton. Alle arbeiten gleichzeitig an derselben Frage, keiner springt vor. Pro Frage aufschreiben, was unter „Ergebnis“ steht, nicht mehr. Referenten gehen rum und lesen mit. Typische Ausweichantworten: bei 1 „läuft ganz gut“ statt Zahl; bei 2 keine Zahl oder kein Datum; bei 3 „mehr Geld“ ohne Bild; bei 4 „die Leute wollen nicht“ statt eigenem Anteil; bei 5 „mehr Gas geben“ statt Termin. Dann nachhaken: „Schreib die Zahl hin.“ Frage 1 kommt aus dem Organigramm vom Dienstag, Frage 2 und 5 aus der Einzelarbeit von eben.</aside>
 </section>
 
 <section id="sparring" class="dunkel sparring">
@@ -244,6 +252,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261208c"></script>
+<script src="engine.js?v=20261208d"></script>
 </body>
 </html>
