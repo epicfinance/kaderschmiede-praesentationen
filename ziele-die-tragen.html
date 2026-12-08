@@ -126,8 +126,21 @@ section.titel h1{font-size:250px}
 .pitch .ph.aktiv .zeit,.pitch .ph.aktiv p{color:var(--bone)}
 .pitch .ph.aktiv p.erg{border-top-color:var(--bone)}
 
+/* Sparring in Paaren: 8 Phasen in zwei Reihen (A oben, B unten) */
+.paare{gap:30px}
+.paare .phasen.acht{grid-template-columns:repeat(4,1fr);gap:12px}
+.paare .ph{padding:16px 22px;gap:4px}
+.paare .ph h3{font-size:46px}
+.paare{padding-top:84px;gap:24px}
+.paare h2{font-size:96px}
+.paare .ph{padding:14px 22px}
+.paare .ph h3{font-size:42px}
+.paare .ph p{font-size:22px}
+.paare .feedback{display:flex;gap:28px;align-items:baseline}
+.paare .feedback p{font-size:28px}
+
 </style>
-<link rel="stylesheet" href="engine.css?v=20261208f">
+<link rel="stylesheet" href="engine.css?v=20261208g">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -211,7 +224,7 @@ section.titel h1{font-size:250px}
 <p data-step="3"><b>Welche Checkpoints?</b><span>Rückwärts von der Zahl: Was muss Ende Februar stehen, was Ende Januar? Karte 2 zeigt dir, wo es haken kann.</span></p>
 </div>
 <div class="timer mini" data-total="1200"></div>
-<aside>20 Minuten Einzelarbeit. Kürzer als früher geplant, weil Fokus-Leute, Datum und Lücken schon vom Dienstag auf den Karten stehen: Hier wird nichts neu aufgenommen, nur aus der Ist-Aufnahme ein Plan gemacht. Die gewonnenen 10 Minuten gehen ins Sparring. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
+<aside>20 Minuten Einzelarbeit. Fokus-Leute, Datum und Lücken stehen schon vom Dienstag auf den Karten: Hier wird nichts neu aufgenommen, nur aus der Ist-Aufnahme ein Plan gemacht. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
 </section>
 
 <section id="pitch1" class="dunkel sparring pitch">
@@ -284,31 +297,33 @@ section.titel h1{font-size:250px}
 <aside>5 Minuten. Wer „mehr Gas geben“ schreibt, hat keinen Plan. Was steht ab nächster Woche im Kalender, was fliegt raus? Danach geht es ins Sparring: Aus den fünf Antworten wird dort der 2-Minuten-Pitch. Referenten gehen rum und lesen mit.</aside>
 </section>
 
-<section id="sparring" class="dunkel sparring">
-<p class="eyebrow">SPARRING IN DREIERN · 2 RUNDEN À 18 MIN</p>
-<h2>Pitch, dann Gegenwind</h2>
-<div class="phasen">
-<div class="ph" data-phase="0"><p class="zeit">2 Min</p><h3>A pitcht</h3><p>Keiner unterbricht.</p></div>
-<div class="ph fb" data-phase="1"><p class="zeit">4 Min</p><h3>Feedback</h3><p>B und C an A.</p></div>
-<div class="ph" data-phase="2"><p class="zeit">2 Min</p><h3>B pitcht</h3><p>Keiner unterbricht.</p></div>
-<div class="ph fb" data-phase="3"><p class="zeit">4 Min</p><h3>Feedback</h3><p>A und C an B.</p></div>
-<div class="ph" data-phase="4"><p class="zeit">2 Min</p><h3>C pitcht</h3><p>Keiner unterbricht.</p></div>
-<div class="ph fb" data-phase="5"><p class="zeit">4 Min</p><h3>Feedback</h3><p>A und B an C.</p></div>
+<section id="sparring" class="dunkel sparring paare">
+<p class="eyebrow">SPARRING IN PAAREN · 2 DURCHGÄNGE À 16 MIN</p>
+<h2>Pitch, dann Feedback</h2>
+<div class="phasen acht">
+<div class="ph" data-phase="0"><p class="zeit">2 Min</p><h3>A pitcht</h3><p>B hört nur zu.</p></div>
+<div class="ph fb" data-phase="1"><p class="zeit">2 Min</p><h3>Feedback</h3><p>B spiegelt, fragt, gibt Feedback.</p></div>
+<div class="ph" data-phase="2"><p class="zeit">2 Min</p><h3>A pitcht neu</h3><p>Geschärft, mit dem Feedback.</p></div>
+<div class="ph fb" data-phase="3"><p class="zeit">2 Min</p><h3>Feedback</h3><p>Was ist jetzt besser?</p></div>
+<div class="ph" data-phase="4"><p class="zeit">2 Min</p><h3>B pitcht</h3><p>A hört nur zu.</p></div>
+<div class="ph fb" data-phase="5"><p class="zeit">2 Min</p><h3>Feedback</h3><p>A spiegelt, fragt, gibt Feedback.</p></div>
+<div class="ph" data-phase="6"><p class="zeit">2 Min</p><h3>B pitcht neu</h3><p>Geschärft, mit dem Feedback.</p></div>
+<div class="ph fb" data-phase="7"><p class="zeit">2 Min</p><h3>Feedback</h3><p>Was ist jetzt besser?</p></div>
 </div>
-<div class="feedback"><p class="lbl">Feedback</p><p>Ist das Ziel klar? Ist der Plan glaubwürdig? Wo ist er nicht wasserdicht?</p></div>
-<div class="timer unten" data-total="1080" data-split="120,360,480,720,840" data-rounds="2" data-phases="A pitcht|Feedback an A|B pitcht|Feedback an B|C pitcht|Feedback an C"></div>
-<aside>Zwei Runden à 18 Minuten: je 2 Minuten Pitch und 4 Minuten Feedback. Dazwischen ca. 4 Minuten, um neue Dreier zu bilden. Jeder Klick startet eine Runde, die aktive Phase leuchtet rot, bei jedem Wechsel kommt ein Ton. Nach Runde 1: neue Dreier bilden und mit dem geschärften Pitch nochmal. Feedback heißt Gegenwind, nicht Lob. Prüfen gegen die vier Punkte: Zahl je Direktem, Controlling-Slot, Checkpoints, Sparringspartner. Referenten begleiten je eine Dreiergruppe und geben als Erste Feedback.</aside>
+<div class="feedback"><p class="lbl">Feedback</p><p>Kein Gespräch, keine Diskussion. Ist das Ziel klar? Ist das Warum spürbar? Ist der Plan glaubwürdig?</p></div>
+<div class="timer unten" data-total="960" data-split="120,240,360,480,600,720,840" data-rounds="2" data-phases="A pitcht|Feedback an A|A pitcht neu|Feedback an A|B pitcht|Feedback an B|B pitcht neu|Feedback an B"></div>
+<aside>Zwei Durchgänge à 16 Minuten, jeder pitcht viermal. Paare statt Dreier, weil es keine Unterhaltung zwischen A und B geben soll: Pitch, dann Feedback, dann der geschärfte Pitch. Feedback heißt spiegeln („Ich habe verstanden …“), Fragen stellen, Gegenwind geben, nicht diskutieren. Jeder Klick startet einen Durchgang, die aktive Phase leuchtet rot, bei jedem Wechsel kommt ein Ton. Der Block hat 40 Minuten: 32 Minuten Takt, der Rest ist für die Erklärung vorab und den Partnerwechsel nach Durchgang 1. Referenten gehen von Paar zu Paar und hören bei den Pitches zu. Externe (Heimbruch, Labusch, Stipp) bilden Paare untereinander, bei ungerader Zahl spielt ein Referent den Partner.</aside>
 </section>
 
 <section id="fest" class="dunkel">
 <p class="eyebrow">FESTMACHEN</p>
 <h2>Bevor du den Raum verlässt</h2>
 <div class="liste">
-<p data-step="1"><b>Sparringspartner festlegen.</b><span>Für ganz Q1. Interne mit Internen, Externe mit Externen.</span></p>
+<p data-step="1"><b>Sparringspartner festlegen.</b><span>Für ganz Q1. Einer deiner zwei Sparring-Partner von eben.</span></p>
 <p data-step="2"><b>Ersten Checkpoint gemeinsam in den Kalender.</b><span>Jetzt, beide am Handy, mit Einladung.</span></p>
 </div>
 <div class="timer mini" data-total="300"></div>
-<aside>5 Minuten. Am einfachsten nimmt man jemanden aus einer der beiden Sparring-Runden, der den Pitch schon kennt. Die Externen (Heimbruch, Labusch, Stipp) bilden untereinander Paare oder einen Dreier: Sie kennen die Zahlen und das Cockpit der Internen nicht und sitzen in einer ähnlichen Lage. Referenten prüfen: Hat jeder einen Partner? Ist die Einladung wirklich raus? Danach direkt weiter zu Feedback und Ende.</aside>
+<aside>5 Minuten. Am einfachsten nimmt man jemanden aus einem der beiden Sparring-Durchgänge, der den Pitch schon kennt. Die Externen (Heimbruch, Labusch, Stipp) bilden untereinander Paare oder einen Dreier: Sie kennen die Zahlen und das Cockpit der Internen nicht und sitzen in einer ähnlichen Lage. Referenten prüfen: Hat jeder einen Partner? Ist die Einladung wirklich raus? Danach direkt weiter zu Feedback und Ende.</aside>
 </section>
 
 <section id="abschluss" class="akzent">
@@ -322,6 +337,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261208f"></script>
+<script src="engine.js?v=20261208g"></script>
 </body>
 </html>
