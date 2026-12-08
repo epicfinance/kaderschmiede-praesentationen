@@ -57,7 +57,7 @@ section.titel h1{font-size:250px}
 .vier .karte{padding:34px}
 .vier .nr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:100px;line-height:.85;color:var(--red)}
 .vier .karte p.was{color:var(--white);font-size:34px;font-weight:600;line-height:1.2}
-.ablaufleiste{display:grid;grid-template-columns:7fr 30fr 20fr 30fr 7fr;gap:8px}
+.ablaufleiste{display:grid;grid-template-columns:7fr 20fr 20fr 40fr 7fr;gap:8px}
 .ablaufleiste div{background:var(--ink2);border-top:6px solid var(--red);padding:14px 18px;font-size:24px;color:var(--bone);white-space:nowrap;overflow:hidden}
 .ablaufleiste b{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:36px;color:var(--white);margin-right:10px}
 
@@ -104,7 +104,7 @@ section.titel h1{font-size:250px}
 #pitch h2{font-size:120px}
 
 </style>
-<link rel="stylesheet" href="engine.css?v=20261208b">
+<link rel="stylesheet" href="engine.css?v=20261208c">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -125,7 +125,7 @@ section.titel h1{font-size:250px}
 <div class="karte" data-step="4"><p class="nr">4</p><p class="was">Ein Sparringspartner</p><p>Einer aus der Runde, der im Q1 nachfragt.</p></div>
 </div>
 <div class="ablaufleiste unten" data-step="5">
-<div><b>5′</b>Input</div><div><b>30′</b>Plan bauen</div><div><b>20′</b>Pitch</div><div><b>30′</b>Sparring</div><div><b>5′</b>Fest</div>
+<div><b>5′</b>Input</div><div><b>20′</b>Plan bauen</div><div><b>20′</b>Pitch</div><div><b>40′</b>Sparring</div><div><b>5′</b>Fest</div>
 </div>
 <aside>Die vier Punkte per Klick, dann der Ablauf. Das ist die Messlatte für alles, was jetzt kommt: Im Sparring wird genau das geprüft. Fehlt einer der vier Punkte, ist der Plan nicht wasserdicht.</aside>
 </section>
@@ -138,7 +138,7 @@ section.titel h1{font-size:250px}
 <div class="karte" data-step="1"><p class="nr">Karte 1</p><p class="was">Organigramm-Coaching, Teil 1</p><p>Name und Datum: Bis wann stellt er seinen nächsten VP ein?</p></div>
 <div class="karte" data-step="2"><p class="nr">Karte 2</p><p class="was">Organigramm-Coaching, Teil 2</p><p>Die 3–5 Dinge, die ihm gerade fehlen. Heute Mittag ist daraus die Skill-Checkliste geworden.</p></div>
 </div>
-<p class="fussnote unten" data-step="3">Beide Karten jetzt auf den Tisch.</p>
+<p class="fussnote unten" data-step="3">Beide Karten jetzt auf den Tisch. Dienstag war die Ist-Aufnahme, jetzt wird daraus der Plan.</p>
 <aside>Kurz halten, ca. 1 Minute. Wer seine Karten nicht mehr hat: die Namen aus der Skill-Checkliste von heute Mittag nehmen. Daniel Kuhlen war am Dienstag in Gruppe 1 und hat keine Karten. Er nimmt den Direkten, mit dem er heute Mittag gearbeitet hat, und noch einen zweiten.</aside>
 </section>
 
@@ -160,10 +160,10 @@ section.titel h1{font-size:250px}
 <div data-step="1"><b>5′</b><p><strong>Zahlen</strong><span>B1 und P1 der Woche im Cockpit. Ziel erreicht?</span></p></div>
 <div data-step="2"><b>10′</b><p><strong>Wachstumspipeline</strong><span>Welche P1 und AEC liefen? Wo steht jeder PP?</span></p></div>
 <div data-step="3"><b>10′</b><p><strong>Potenzialliste</strong><span>Neue Namen, nächster Schritt je Name. P1 für nächste Woche zusammen terminieren.</span></p></div>
-<div data-step="4"><b>5′</b><p><strong>Ein Skill</strong><span>Einen Punkt aus der Skill-Checkliste: Stand, nächster Schritt.</span></p></div>
+<div data-step="4"><b>5′</b><p><strong>Ein Skill</strong><span>Der nächste Punkt aus der Skill-Checkliste von heute Mittag: Stand, nächster Schritt.</span></p></div>
 </div>
 <p class="out unten" data-step="5"><b>Output:</b> Die P1-Termine für nächste Woche stehen im Kalender.</p>
-<aside>Agenda per Klick. Wichtig: Der Slot ist kein Umsatz-Meeting. Umsatz sind nur die ersten 5 Minuten, der Rest ist Wachstum. Wachstumspipeline im Cockpit unter Auswertungen. Gleicher Wochentag, gleiche Uhrzeit, als Serie, damit er nicht jede Woche neu verhandelt wird.</aside>
+<aside>Agenda per Klick. Wichtig: Der Slot ist kein Umsatz-Meeting. Umsatz sind nur die ersten 5 Minuten, der Rest ist Wachstum. Wachstumspipeline im Cockpit unter Auswertungen. Gleicher Wochentag, gleiche Uhrzeit, als Serie, damit er nicht jede Woche neu verhandelt wird. Der Termin mit dem VP aus der VP-Entwicklung kann der erste Slot sein, dann ist es ein Termin und nicht zwei.</aside>
 </section>
 
 <section id="checkpoints" class="dunkel">
@@ -183,12 +183,12 @@ section.titel h1{font-size:250px}
 <p class="eyebrow">EINZELARBEIT</p>
 <h2>Direkter für Direkter</h2>
 <div class="liste">
-<p data-step="1"><b>Wie viele Direkte hat er am 31.03.?</b><span>Für jeden Fokus-Direkten eine Zahl.</span></p>
-<p data-step="2"><b>Wann ist dein Controlling-Slot mit ihm?</b><span>30 Minuten, Wochentag und Uhrzeit. Jetzt als Serie in den Kalender, nicht nachher.</span></p>
-<p data-step="3"><b>Welche Checkpoints?</b><span>Rückwärts rechnen: Was muss Ende Februar stehen, was Ende Januar? Zahl plus Datum.</span></p>
+<p data-step="1"><b>Wie viele Direkte hat er am 31.03.?</b><span>Startpunkt ist Karte 1: Das Datum für den nächsten VP hast du schon. Jetzt die Zahl bis Quartalsende.</span></p>
+<p data-step="2"><b>Wann ist dein Controlling-Slot mit ihm?</b><span>Am Dienstag hast du geschaut, ob es einen gibt. Jetzt legst du ihn fest: 30 Minuten, Wochentag, Uhrzeit, als Serie in den Kalender.</span></p>
+<p data-step="3"><b>Welche Checkpoints?</b><span>Rückwärts von der Zahl: Was muss Ende Februar stehen, was Ende Januar? Karte 2 zeigt dir, wo es haken kann.</span></p>
 </div>
-<div class="timer mini" data-total="1800"></div>
-<aside>30 Minuten Einzelarbeit. Der Input davor bekommt die 5 Minuten, die beim Festmachen frei werden. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
+<div class="timer mini" data-total="1200"></div>
+<aside>20 Minuten Einzelarbeit. Kürzer als früher geplant, weil Fokus-Leute, Datum und Lücken schon vom Dienstag auf den Karten stehen: Hier wird nichts neu aufgenommen, nur aus der Ist-Aufnahme ein Plan gemacht. Die gewonnenen 10 Minuten gehen ins Sparring. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
 </section>
 
 <section id="pitch" class="dunkel">
@@ -207,19 +207,19 @@ section.titel h1{font-size:250px}
 </section>
 
 <section id="sparring" class="dunkel sparring">
-<p class="eyebrow">SPARRING IN DREIERN · 2 RUNDEN</p>
+<p class="eyebrow">SPARRING IN DREIERN · 2 RUNDEN À 18 MIN</p>
 <h2>Pitch, dann Gegenwind</h2>
 <div class="phasen">
 <div class="ph" data-phase="0"><p class="zeit">2 Min</p><h3>A pitcht</h3><p>Keiner unterbricht.</p></div>
-<div class="ph fb" data-phase="1"><p class="zeit">3 Min</p><h3>Feedback</h3><p>B und C an A.</p></div>
+<div class="ph fb" data-phase="1"><p class="zeit">4 Min</p><h3>Feedback</h3><p>B und C an A.</p></div>
 <div class="ph" data-phase="2"><p class="zeit">2 Min</p><h3>B pitcht</h3><p>Keiner unterbricht.</p></div>
-<div class="ph fb" data-phase="3"><p class="zeit">3 Min</p><h3>Feedback</h3><p>A und C an B.</p></div>
+<div class="ph fb" data-phase="3"><p class="zeit">4 Min</p><h3>Feedback</h3><p>A und C an B.</p></div>
 <div class="ph" data-phase="4"><p class="zeit">2 Min</p><h3>C pitcht</h3><p>Keiner unterbricht.</p></div>
-<div class="ph fb" data-phase="5"><p class="zeit">3 Min</p><h3>Feedback</h3><p>A und B an C.</p></div>
+<div class="ph fb" data-phase="5"><p class="zeit">4 Min</p><h3>Feedback</h3><p>A und B an C.</p></div>
 </div>
 <div class="feedback"><p class="lbl">Feedback</p><p>Ist das Ziel klar? Ist der Plan glaubwürdig? Wo ist er nicht wasserdicht?</p></div>
-<div class="timer unten" data-total="900" data-split="120,300,420,600,720" data-rounds="2" data-phases="A pitcht|Feedback an A|B pitcht|Feedback an B|C pitcht|Feedback an C"></div>
-<aside>Zwei Runden à 15 Minuten. Jeder Klick startet eine Runde, die aktive Phase leuchtet rot, bei jedem Wechsel kommt ein Ton. Nach Runde 1: neue Dreier bilden und mit dem geschärften Pitch nochmal. Feedback heißt Gegenwind, nicht Lob. Prüfen gegen die vier Punkte: Zahl je Direktem, Controlling-Slot, Checkpoints, Sparringspartner. Referenten begleiten je eine Dreiergruppe und geben als Erste Feedback.</aside>
+<div class="timer unten" data-total="1080" data-split="120,360,480,720,840" data-rounds="2" data-phases="A pitcht|Feedback an A|B pitcht|Feedback an B|C pitcht|Feedback an C"></div>
+<aside>Zwei Runden à 18 Minuten: je 2 Minuten Pitch und 4 Minuten Feedback. Dazwischen ca. 4 Minuten, um neue Dreier zu bilden. Jeder Klick startet eine Runde, die aktive Phase leuchtet rot, bei jedem Wechsel kommt ein Ton. Nach Runde 1: neue Dreier bilden und mit dem geschärften Pitch nochmal. Feedback heißt Gegenwind, nicht Lob. Prüfen gegen die vier Punkte: Zahl je Direktem, Controlling-Slot, Checkpoints, Sparringspartner. Referenten begleiten je eine Dreiergruppe und geben als Erste Feedback.</aside>
 </section>
 
 <section id="fest" class="dunkel">
@@ -244,6 +244,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261208b"></script>
+<script src="engine.js?v=20261208c"></script>
 </body>
 </html>
