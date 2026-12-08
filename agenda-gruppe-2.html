@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Agenda Gruppe 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap">
+<style>
+/* Stornofabrik CI wie die anderen Kaderschmiede-Decks: fast schwarz, ein Signature-Rot. Display Dharma Gothic E in Versalien, Fließtext Work Sans. */
+:root{
+  --black:#0A0A0A; --ink:#161616; --ink2:#1F1F1F; --rule:#2A2A2A;
+  --white:#FFFFFF; --bone:#F5F2EE; --fog:#BFBFBF; --fog2:#8A8A8A;
+  --red:#B71C1C; --redhot:#E04848;
+}
+body{font-family:'Work Sans',Arial,sans-serif;color:var(--white)}
+section{padding:128px;background:var(--ink);color:var(--white);display:flex;flex-direction:column;gap:40px}
+section.dunkel{background:var(--black);color:var(--white)}
+section.akzent{background:radial-gradient(ellipse at center,#B71C1C 0%,#7F1212 55%,#4A0A0A 85%,#0A0A0A 100%);color:var(--white)}
+h1,h2,h3{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:1px}
+h1{font-size:220px;line-height:.86}
+h2{font-size:130px;line-height:.9}
+h3{font-size:64px;line-height:.95}
+p{font-size:34px;line-height:1.35;margin:0}
+.eyebrow{font-size:26px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:var(--redhot)}
+.akzent .eyebrow{color:var(--bone)}
+.leise{color:var(--fog)}
+.unten{margin-top:auto}
+.akzent .unten{color:var(--bone)}
+.karte{background:var(--ink2);border-top:8px solid var(--red);padding:40px;display:flex;flex-direction:column;gap:18px}
+.karte h3{color:var(--white);font-size:76px}
+.karte p{color:var(--fog);font-size:30px;line-height:1.35}
+.karte .zitat{color:var(--bone);font-style:italic}
+.qrkarte{background:var(--ink2);border-top:8px solid var(--red);padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.qrweiss{background:var(--white);padding:10px}
+.qrkarte .qrtitel{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:56px;font-weight:700;line-height:.95;text-transform:uppercase;color:var(--white);text-align:center}
+.qrkarte .qrsub{font-size:24px;line-height:1.3;color:var(--fog);text-align:center}
+.fussnote{font-size:26px;color:var(--fog2)}
+.drei{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.zeitmarke{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:44px;color:var(--redhot);letter-spacing:1px}
+
+
+/* Agenda fürs Publikum: Uhrzeit als Taktgeber links, Pausen leise */
+section.agenda{padding:84px 128px 72px;gap:0}
+.agenda .kopf{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding:8px 0 22px;border-bottom:4px solid var(--red)}
+.agenda h2{font-size:104px}
+.agenda .motto{font-size:30px;color:var(--fog);text-align:right;max-width:760px;line-height:1.3}
+.agenda .motto b{display:block;font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:52px;color:var(--white);text-transform:uppercase;letter-spacing:1px;font-weight:700}
+.plan{display:flex;flex-direction:column;flex:1;justify-content:space-evenly;padding-top:10px}
+.zeile{display:grid;grid-template-columns:170px 1fr auto;gap:36px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--rule)}
+.zeile .uhr{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-weight:700;font-size:50px;line-height:1;color:var(--redhot);letter-spacing:1px}
+.zeile .was{font-size:36px;font-weight:600;line-height:1.2;color:var(--white)}
+.zeile .was small{font-size:27px;font-weight:400;color:var(--fog);margin-left:18px}
+.zeile .wer{font-size:28px;color:var(--bone);text-align:right;white-space:nowrap}
+.zeile.pause{padding:4px 0}
+.zeile.pause .uhr{font-size:36px;color:var(--fog2)}
+.zeile.pause .was{font-size:26px;font-weight:400;color:var(--fog2);text-transform:uppercase;letter-spacing:4px}
+.zeile.ende{border-bottom:0}
+.zeile.ende .uhr{color:var(--fog)}
+.zeile.ende .was{font-size:26px;font-weight:400;color:var(--fog);text-transform:uppercase;letter-spacing:4px}
+
+</style>
+<link rel="stylesheet" href="engine.css?v=20261208a">
+</head>
+<body>
+<div id="viewport"><div id="stage" class="stage">
+<section id="g2-tag1" class="agenda dunkel">
+<p class="eyebrow">KADERSCHMIEDE · GRUPPE 2</p>
+<div class="kopf">
+<h2>Tag 1 · Di 08.12.</h2>
+<p class="motto"><b>Von 6×6 zu 3×3</b>Deine Direkten stellen selbst ein.</p>
+</div>
+<div class="plan">
+<div class="zeile"><span class="uhr">09:00</span><span class="was">Ankommen und 3×3</span><span class="wer">Rik</span></div>
+<div class="zeile"><span class="uhr">09:15</span><span class="was">Organigramm-Coaching, Teil 1<small>Wer sind deine Fokus-Leute?</small></span><span class="wer">Kleingruppen</span></div>
+<div class="zeile"><span class="uhr">11:30</span><span class="was">Die Macht der Fragen</span><span class="wer">Jan</span></div>
+<div class="zeile pause"><span class="uhr">12:00</span><span class="was">Mittag</span><span></span></div>
+<div class="zeile"><span class="uhr">13:15</span><span class="was">Die Macht der Fragen: Training<small>Vier Fälle, mal Recruiter, mal PP</small></span><span class="wer">Jan</span></div>
+<div class="zeile"><span class="uhr">14:00</span><span class="was">Controlling live und Sprint<small>Die Nachrichten gehen heute raus</small></span><span class="wer">Sascha</span></div>
+<div class="zeile pause"><span class="uhr">14:45</span><span class="was">Pause</span><span></span></div>
+<div class="zeile"><span class="uhr">15:00</span><span class="was">Organigramm-Coaching, Teil 2<small>Wie arbeitest du mit deinen Fokus-Leuten?</small></span><span class="wer">Kleingruppen</span></div>
+<div class="zeile"><span class="uhr">16:15</span><span class="was">Podium: Jan, Sascha, Alex<small>Eure Fragen</small></span><span class="wer">Rik</span></div>
+<div class="zeile ende"><span class="uhr">17:00</span><span class="was">Ende</span><span></span></div>
+</div>
+<aside>Nach der Begrüßung zeigen und einmal den Tag durchgehen. Zeiten aus der Agenda Gruppe 2, Stand 08.12.</aside>
+</section>
+
+<section id="g2-tag2" class="agenda dunkel">
+<p class="eyebrow">KADERSCHMIEDE · GRUPPE 2</p>
+<div class="kopf">
+<h2>Tag 2 · Mi 09.12.</h2>
+<p class="motto"><b>Vom Plan zur Umsetzung</b>Jeder geht mit einem 3×3-Plan für Q1 raus.</p>
+</div>
+<div class="plan">
+<div class="zeile"><span class="uhr">09:00</span><span class="was">Check-in: Antworten aus dem Controlling</span><span class="wer">Rik</span></div>
+<div class="zeile"><span class="uhr">09:30</span><span class="was">Hot Seats</span><span class="wer">Rik</span></div>
+<div class="zeile pause"><span class="uhr">10:30</span><span class="was">Pause</span><span></span></div>
+<div class="zeile"><span class="uhr">10:45</span><span class="was">Führung: Höfliche Härte</span><span class="wer">Alex</span></div>
+<div class="zeile pause"><span class="uhr">12:00</span><span class="was">Mittag</span><span></span></div>
+<div class="zeile"><span class="uhr">13:15</span><span class="was">VP-Entwicklung<small>Erst ich, dann du</small></span><span class="wer">Rik</span></div>
+<div class="zeile pause"><span class="uhr">14:45</span><span class="was">Pause</span><span></span></div>
+<div class="zeile"><span class="uhr">15:00</span><span class="was">Ziele, die tragen<small>Dein 3×3-Plan für Q1</small></span><span class="wer">Rik</span></div>
+<div class="zeile"><span class="uhr">16:30</span><span class="was">Feedback und Abschluss</span><span class="wer">Rik</span></div>
+<div class="zeile ende"><span class="uhr">17:00</span><span class="was">Ende</span><span></span></div>
+</div>
+<aside>Morgens zum Start zeigen. Zeiten aus der Agenda Gruppe 2, Stand 08.12.</aside>
+</section>
+</div></div>
+<div id="hud"><a href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Agenda</a><span id="pos"></span><button id="bPrev" aria-label="Zurück">←</button><button id="bNext" aria-label="Weiter">→</button><button id="bNotes">Notizen</button><button id="bRef">Referentenansicht</button><button id="bFull">Vollbild</button><button id="bHelp">?</button></div>
+<div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
+<div id="notes" hidden></div>
+<div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
+<script src="engine.js?v=20261208a"></script>
+</body>
+</html>
