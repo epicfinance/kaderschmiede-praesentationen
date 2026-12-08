@@ -110,9 +110,24 @@ section.titel h1{font-size:250px}
 #pitch{padding-top:96px;gap:30px}
 #pitch h2{font-size:92px}
 #pitch .ph h3{font-size:42px}
+#pitch .phasen.fuenfer{grid-template-columns:repeat(5,1fr)}
+#pitch .ph p{font-size:24px}
+
+/* Pitch: eine Folie je Frage, Kacheln bauen sich auf */
+.pitch{padding-top:96px;gap:30px}
+.pitch h2{font-size:92px}
+.pitch .phasen.fuenfer{grid-template-columns:repeat(5,1fr)}
+.pitch .ph h3{font-size:42px}
+.pitch .ph p{font-size:24px}
+.pitch .ph p.erg{margin-top:auto;color:var(--bone);font-weight:600;font-size:22px;border-top:1px solid #3a3a3a;padding-top:10px}
+.pitch .ph.zu{visibility:hidden}
+.pitch .ph.fertig{opacity:.4}
+.pitch .ph.aktiv{background:var(--red);border-top-color:var(--bone)}
+.pitch .ph.aktiv .zeit,.pitch .ph.aktiv p{color:var(--bone)}
+.pitch .ph.aktiv p.erg{border-top-color:var(--bone)}
 
 </style>
-<link rel="stylesheet" href="engine.css?v=20261208d">
+<link rel="stylesheet" href="engine.css?v=20261208f">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -199,19 +214,74 @@ section.titel h1{font-size:250px}
 <aside>20 Minuten Einzelarbeit. Kürzer als früher geplant, weil Fokus-Leute, Datum und Lücken schon vom Dienstag auf den Karten stehen: Hier wird nichts neu aufgenommen, nur aus der Ist-Aufnahme ein Plan gemacht. Die gewonnenen 10 Minuten gehen ins Sparring. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
 </section>
 
-<section id="pitch" class="dunkel sparring">
-<p class="eyebrow">2-MINUTEN-PITCH · 20 MIN IM TAKT</p>
+<section id="pitch1" class="dunkel sparring pitch">
+<p class="eyebrow">2-MINUTEN-PITCH · FRAGE 1 VON 5</p>
 <h2>Dein 3×3 in zwei Minuten</h2>
-<div class="phasen">
-<div class="ph" data-phase="0"><p class="zeit">3 Min</p><h3>1 · Wo stehst du?</h3><p>Wie viele deiner Direkten stellen heute selbst ein? Wer hat zuletzt eingestellt, und wann?</p><p class="erg">Eine Zahl, ein Name.</p></div>
-<div class="ph" data-phase="1"><p class="zeit">3 Min</p><h3>2 · Wo willst du hin?</h3><p>„Am 31.03. haben meine Fokus-Leute zusammen X neue Direkte.“ X ist die Summe aus deinem Plan.</p><p class="erg">Dein Satz, mit Zahl.</p></div>
-<div class="ph" data-phase="2"><p class="zeit">4 Min</p><h3>3 · Warum?</h3><p>Was ändert sich für dich, wenn es klappt? Und für deine Fokus-Leute? Ein Bild, kein „mehr Wachstum“.</p><p class="erg">Ein Satz für dich, einer für sie.</p></div>
-<div class="ph" data-phase="3"><p class="zeit">4 Min</p><h3>4 · Was steht im Weg?</h3><p>Woran scheitert es, wenn du nichts änderst: Motiv, Potenziale, Terminierung, Zeit oder du selbst? Woran merkst du es zuerst?</p><p class="erg">Ein Engpass. Ehrlich.</p></div>
-<div class="ph" data-phase="4"><p class="zeit">3 Min</p><h3>5 · Wie ist dein Plan?</h3><p>Dein Slot mit Tag und Uhrzeit. Dein erster Checkpoint mit Datum. Was du in den nächsten 7 Tagen tust.</p><p class="erg">Drei Sätze.</p></div>
-<div class="ph fb" data-phase="5"><p class="zeit">3 Min</p><h3>Laut üben</h3><p>Einmal halblaut, Stoppuhr am Handy. Über zwei Minuten? Kürzen, nicht schneller reden.</p><p class="erg">Pitch steht.</p></div>
+<div class="phasen fuenfer">
+<div class="ph aktiv"><p class="zeit">5 Min</p><h3>1 · Wo stehst du?</h3><p>Wer rekrutiert aktuell selbst? Wer hat schon Direkte, wer noch keine? Warum? Wie viel Fokus hast du selbst darauf? Warum?</p><p class="erg">Hier wird analysiert. Ausführlich.</p></div>
+<div class="ph zu"><p class="zeit">2 Min</p><h3>2 · Wo willst du hin?</h3><p>Dein Ziel bis 31.03.</p><p class="erg">Kurz, klar, fokussiert.</p></div>
+<div class="ph zu"><p class="zeit">5 Min</p><h3>3 · Warum?</h3><p>Warum ist es das wert, dafür loszugehen? Was verändert sich für die? Für dich? Wie sieht dein Alltag danach aus? Welchen Impact hätte das auf dein Ergebnis 2027?</p><p class="erg">Hier kommt Emotion rein.</p></div>
+<div class="ph zu"><p class="zeit">3 Min</p><h3>4 · Was steht im Weg?</h3><p>Blockaden, Hindernisse, Einwände, Engpässe.</p><p class="erg">Aufzählen, nicht erklären.</p></div>
+<div class="ph zu"><p class="zeit">5 Min</p><h3>5 · Wie ist dein Plan?</h3><p>Was veränderst du ab sofort? Was machst du mit deinen VPs? Wie verändert sich deine Führung? Was baust du ein, was streichst du raus? Wann setzt du um?</p><p class="erg">Hier baust du Commitment auf.</p></div>
 </div>
-<div class="timer unten" data-total="1200" data-split="180,360,600,840,1020" data-phases="1 · Wo stehst du?|2 · Wo willst du hin?|3 · Warum?|4 · Was steht im Weg?|5 · Wie ist dein Plan?|Laut üben"></div>
-<aside>Eine Frage nach der anderen, jede mit eigenem Zeitfenster. Der Klick startet den Countdown, die aktive Frage leuchtet rot, beim Wechsel kommt ein Ton. Alle arbeiten gleichzeitig an derselben Frage, keiner springt vor. Pro Frage aufschreiben, was unter „Ergebnis“ steht, nicht mehr. Referenten gehen rum und lesen mit. Typische Ausweichantworten: bei 1 „läuft ganz gut“ statt Zahl; bei 2 keine Zahl oder kein Datum; bei 3 „mehr Geld“ ohne Bild; bei 4 „die Leute wollen nicht“ statt eigenem Anteil; bei 5 „mehr Gas geben“ statt Termin. Dann nachhaken: „Schreib die Zahl hin.“ Frage 1 kommt aus dem Organigramm vom Dienstag, Frage 2 und 5 aus der Einzelarbeit von eben.</aside>
+<div class="timer unten" data-total="300" data-phases="1 · Wo stehst du?"></div>
+<aside>Fünf Fragen, nacheinander. Jede Frage bekommt ihre eigene Zeit, alle arbeiten gleichzeitig an derselben, keiner springt vor. Klick 1 auf jeder Folie startet den Countdown der aktiven Kachel, der nächste Klick deckt die nächste Kachel auf. 5 Minuten. Grundlage ist das Organigramm vom Dienstag. Ehrlich analysieren, auch den eigenen Anteil: Wie viel Zeit in deiner Woche geht wirklich in das Wachstum deiner Direkten? Referenten gehen rum und lesen mit.</aside>
+</section>
+
+<section id="pitch2" class="dunkel sparring pitch">
+<p class="eyebrow">2-MINUTEN-PITCH · FRAGE 2 VON 5</p>
+<h2>Dein 3×3 in zwei Minuten</h2>
+<div class="phasen fuenfer">
+<div class="ph fertig"><p class="zeit">5 Min</p><h3>1 · Wo stehst du?</h3><p>Wer rekrutiert aktuell selbst? Wer hat schon Direkte, wer noch keine? Warum? Wie viel Fokus hast du selbst darauf? Warum?</p><p class="erg">Hier wird analysiert. Ausführlich.</p></div>
+<div class="ph aktiv"><p class="zeit">2 Min</p><h3>2 · Wo willst du hin?</h3><p>Dein Ziel bis 31.03.</p><p class="erg">Kurz, klar, fokussiert.</p></div>
+<div class="ph zu"><p class="zeit">5 Min</p><h3>3 · Warum?</h3><p>Warum ist es das wert, dafür loszugehen? Was verändert sich für die? Für dich? Wie sieht dein Alltag danach aus? Welchen Impact hätte das auf dein Ergebnis 2027?</p><p class="erg">Hier kommt Emotion rein.</p></div>
+<div class="ph zu"><p class="zeit">3 Min</p><h3>4 · Was steht im Weg?</h3><p>Blockaden, Hindernisse, Einwände, Engpässe.</p><p class="erg">Aufzählen, nicht erklären.</p></div>
+<div class="ph zu"><p class="zeit">5 Min</p><h3>5 · Wie ist dein Plan?</h3><p>Was veränderst du ab sofort? Was machst du mit deinen VPs? Wie verändert sich deine Führung? Was baust du ein, was streichst du raus? Wann setzt du um?</p><p class="erg">Hier baust du Commitment auf.</p></div>
+</div>
+<div class="timer unten" data-total="120" data-phases="2 · Wo willst du hin?"></div>
+<aside>2 Minuten. Ein Satz, die Zahl aus dem Plan von eben: „Am 31.03. haben meine Fokus-Leute zusammen X neue Direkte.“ Referenten gehen rum und lesen mit.</aside>
+</section>
+
+<section id="pitch3" class="dunkel sparring pitch">
+<p class="eyebrow">2-MINUTEN-PITCH · FRAGE 3 VON 5</p>
+<h2>Dein 3×3 in zwei Minuten</h2>
+<div class="phasen fuenfer">
+<div class="ph fertig"><p class="zeit">5 Min</p><h3>1 · Wo stehst du?</h3><p>Wer rekrutiert aktuell selbst? Wer hat schon Direkte, wer noch keine? Warum? Wie viel Fokus hast du selbst darauf? Warum?</p><p class="erg">Hier wird analysiert. Ausführlich.</p></div>
+<div class="ph fertig"><p class="zeit">2 Min</p><h3>2 · Wo willst du hin?</h3><p>Dein Ziel bis 31.03.</p><p class="erg">Kurz, klar, fokussiert.</p></div>
+<div class="ph aktiv"><p class="zeit">5 Min</p><h3>3 · Warum?</h3><p>Warum ist es das wert, dafür loszugehen? Was verändert sich für die? Für dich? Wie sieht dein Alltag danach aus? Welchen Impact hätte das auf dein Ergebnis 2027?</p><p class="erg">Hier kommt Emotion rein.</p></div>
+<div class="ph zu"><p class="zeit">3 Min</p><h3>4 · Was steht im Weg?</h3><p>Blockaden, Hindernisse, Einwände, Engpässe.</p><p class="erg">Aufzählen, nicht erklären.</p></div>
+<div class="ph zu"><p class="zeit">5 Min</p><h3>5 · Wie ist dein Plan?</h3><p>Was veränderst du ab sofort? Was machst du mit deinen VPs? Wie verändert sich deine Führung? Was baust du ein, was streichst du raus? Wann setzt du um?</p><p class="erg">Hier baust du Commitment auf.</p></div>
+</div>
+<div class="timer unten" data-total="300" data-phases="3 · Warum?"></div>
+<aside>5 Minuten. Wenn nur „mehr Geld“ dasteht, nachhaken: Wie sieht dein Dienstag im Sommer aus, wenn es geklappt hat? Was sagt dein Direkter dann über dich? Referenten gehen rum und lesen mit.</aside>
+</section>
+
+<section id="pitch4" class="dunkel sparring pitch">
+<p class="eyebrow">2-MINUTEN-PITCH · FRAGE 4 VON 5</p>
+<h2>Dein 3×3 in zwei Minuten</h2>
+<div class="phasen fuenfer">
+<div class="ph fertig"><p class="zeit">5 Min</p><h3>1 · Wo stehst du?</h3><p>Wer rekrutiert aktuell selbst? Wer hat schon Direkte, wer noch keine? Warum? Wie viel Fokus hast du selbst darauf? Warum?</p><p class="erg">Hier wird analysiert. Ausführlich.</p></div>
+<div class="ph fertig"><p class="zeit">2 Min</p><h3>2 · Wo willst du hin?</h3><p>Dein Ziel bis 31.03.</p><p class="erg">Kurz, klar, fokussiert.</p></div>
+<div class="ph fertig"><p class="zeit">5 Min</p><h3>3 · Warum?</h3><p>Warum ist es das wert, dafür loszugehen? Was verändert sich für die? Für dich? Wie sieht dein Alltag danach aus? Welchen Impact hätte das auf dein Ergebnis 2027?</p><p class="erg">Hier kommt Emotion rein.</p></div>
+<div class="ph aktiv"><p class="zeit">3 Min</p><h3>4 · Was steht im Weg?</h3><p>Blockaden, Hindernisse, Einwände, Engpässe.</p><p class="erg">Aufzählen, nicht erklären.</p></div>
+<div class="ph zu"><p class="zeit">5 Min</p><h3>5 · Wie ist dein Plan?</h3><p>Was veränderst du ab sofort? Was machst du mit deinen VPs? Wie verändert sich deine Führung? Was baust du ein, was streichst du raus? Wann setzt du um?</p><p class="erg">Hier baust du Commitment auf.</p></div>
+</div>
+<div class="timer unten" data-total="180" data-phases="4 · Was steht im Weg?"></div>
+<aside>3 Minuten. Stichworte, keine Romane. Wer erklärt, rechtfertigt sich schon. Referenten gehen rum und lesen mit.</aside>
+</section>
+
+<section id="pitch5" class="dunkel sparring pitch">
+<p class="eyebrow">2-MINUTEN-PITCH · FRAGE 5 VON 5</p>
+<h2>Dein 3×3 in zwei Minuten</h2>
+<div class="phasen fuenfer">
+<div class="ph fertig"><p class="zeit">5 Min</p><h3>1 · Wo stehst du?</h3><p>Wer rekrutiert aktuell selbst? Wer hat schon Direkte, wer noch keine? Warum? Wie viel Fokus hast du selbst darauf? Warum?</p><p class="erg">Hier wird analysiert. Ausführlich.</p></div>
+<div class="ph fertig"><p class="zeit">2 Min</p><h3>2 · Wo willst du hin?</h3><p>Dein Ziel bis 31.03.</p><p class="erg">Kurz, klar, fokussiert.</p></div>
+<div class="ph fertig"><p class="zeit">5 Min</p><h3>3 · Warum?</h3><p>Warum ist es das wert, dafür loszugehen? Was verändert sich für die? Für dich? Wie sieht dein Alltag danach aus? Welchen Impact hätte das auf dein Ergebnis 2027?</p><p class="erg">Hier kommt Emotion rein.</p></div>
+<div class="ph fertig"><p class="zeit">3 Min</p><h3>4 · Was steht im Weg?</h3><p>Blockaden, Hindernisse, Einwände, Engpässe.</p><p class="erg">Aufzählen, nicht erklären.</p></div>
+<div class="ph aktiv"><p class="zeit">5 Min</p><h3>5 · Wie ist dein Plan?</h3><p>Was veränderst du ab sofort? Was machst du mit deinen VPs? Wie verändert sich deine Führung? Was baust du ein, was streichst du raus? Wann setzt du um?</p><p class="erg">Hier baust du Commitment auf.</p></div>
+</div>
+<div class="timer unten" data-total="300" data-phases="5 · Wie ist dein Plan?"></div>
+<aside>5 Minuten. Wer „mehr Gas geben“ schreibt, hat keinen Plan. Was steht ab nächster Woche im Kalender, was fliegt raus? Danach geht es ins Sparring: Aus den fünf Antworten wird dort der 2-Minuten-Pitch. Referenten gehen rum und lesen mit.</aside>
 </section>
 
 <section id="sparring" class="dunkel sparring">
@@ -252,6 +322,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261208d"></script>
+<script src="engine.js?v=20261208f"></script>
 </body>
 </html>
