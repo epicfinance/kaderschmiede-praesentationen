@@ -138,9 +138,34 @@ section.titel h1{font-size:250px}
 .paare .ph p{font-size:22px}
 .paare .feedback{display:flex;gap:28px;align-items:baseline}
 .paare .feedback p{font-size:28px}
+/* Einzelarbeit mit Spickzettel rechts */
+.planref{padding-top:96px;gap:34px}
+.planref h2{font-size:100px}
+.planraster{display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:start}
+.planref .liste{gap:30px}
+.planref .liste p{font-size:34px}
+.planref .liste p span{font-size:25px}
+.spick{display:flex;flex-direction:column;gap:18px}
+.spickoben{display:grid;grid-template-columns:1fr auto;gap:18px}
+.sbox{background:var(--ink2);border-top:6px solid var(--red);padding:20px 24px;display:flex;flex-direction:column;gap:10px}
+.slbl{font-size:20px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--redhot)}
+.srow{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:baseline}
+.srow b{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:38px;color:var(--redhot);line-height:1}
+.srow p{font-size:22px;line-height:1.3;color:var(--fog)}
+.srow strong{color:var(--white);margin-right:6px}
+.sqr{background:var(--ink2);border-top:6px solid var(--red);padding:20px;display:flex;flex-direction:column;align-items:center;gap:8px;width:280px}
+.sqr .qrweiss img{display:block;width:220px;height:220px}
+.sqr .qrtitel{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:44px;font-weight:700;line-height:.95;text-transform:uppercase;color:var(--white);text-align:center}
+.sqr .qrsub{font-size:20px;line-height:1.3;color:var(--fog);text-align:center}
+.scp{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.scp div{background:var(--ink);padding:12px 14px;border-top:4px solid var(--rule)}
+.scp div.ziel{background:var(--red);border-top-color:var(--bone)}
+.scp b{font-family:'Dharma Gothic E','Arial Narrow',Arial,sans-serif;font-size:32px;color:var(--redhot);text-transform:uppercase;line-height:1;display:block}
+.scp .ziel b{color:var(--white)}
+.scp p{font-size:21px;line-height:1.3;color:var(--bone);margin-top:6px}
 
 </style>
-<link rel="stylesheet" href="engine.css?v=20261208g">
+<link rel="stylesheet" href="engine.css?v=20261209a">
 </head>
 <body>
 <div id="viewport"><div id="stage" class="stage">
@@ -215,16 +240,42 @@ section.titel h1{font-size:250px}
 <aside>Beispiel für einen Fokus-Direkten mit dem Ziel „2 neue Direkte bis 31.03.“. Die Zahlen sind Beispiele: Jeder rechnet sein Ziel rückwärts. Was muss Ende Februar stehen, damit der 31.03. klappt? Und was Ende Januar, damit Ende Februar klappt? Wer am Dienstag „Der will gar nicht“ notiert hat: Sein erster Checkpoint ist das Motiv-Gespräch, mit Datum.</aside>
 </section>
 
-<section id="plan" class="dunkel">
-<p class="eyebrow">EINZELARBEIT</p>
+<section id="plan" class="dunkel planref">
+<p class="eyebrow">EINZELARBEIT · FÜR JEDEN FOKUS-DIREKTEN</p>
 <h2>Direkter für Direkter</h2>
+<div class="planraster">
 <div class="liste">
 <p data-step="1"><b>Wie viele Direkte hat er am 31.03.?</b><span>Startpunkt ist Karte 1: Das Datum für den nächsten VP hast du schon. Jetzt die Zahl bis Quartalsende.</span></p>
-<p data-step="2"><b>Wann ist dein Controlling-Slot mit ihm?</b><span>Am Dienstag hast du geschaut, ob es einen gibt. Jetzt legst du ihn fest: 30 Minuten, Wochentag, Uhrzeit, als Serie in den Kalender.</span></p>
+<p data-step="2"><b>Wann ist dein Controlling-Slot mit ihm?</b><span>30 Minuten, Wochentag, Uhrzeit. Jetzt als Serie in den Kalender, mit der Agenda rechts.</span></p>
 <p data-step="3"><b>Welche Checkpoints?</b><span>Rückwärts von der Zahl: Was muss Ende Februar stehen, was Ende Januar? Karte 2 zeigt dir, wo es haken kann.</span></p>
 </div>
+<div class="spick">
+<div class="spickoben">
+<div class="sbox">
+<p class="slbl">Controlling-Slot · 30′ jede Woche</p>
+<div class="srow"><b>5′</b><p><strong>Zahlen</strong> B1 und P1 der Woche. Ziel erreicht?</p></div>
+<div class="srow"><b>10′</b><p><strong>Wachstumspipeline</strong> Welche P1 und AEC liefen? Wo steht jeder PP?</p></div>
+<div class="srow"><b>10′</b><p><strong>Potenzialliste</strong> Neue Namen, nächster Schritt. P1 für nächste Woche zusammen terminieren.</p></div>
+<div class="srow"><b>5′</b><p><strong>Ein Skill</strong> Nächster Punkt aus der Skill-Checkliste.</p></div>
+</div>
+<div class="sqr">
+<div class="qrweiss"><img src="img/qr-slot.png" alt="QR-Code zur Agenda des Controlling-Slots" width="220" height="220"></div>
+<p class="qrtitel">Aufs Handy</p>
+<p class="qrsub">Agenda kopieren, Serie in den Kalender</p>
+</div>
+</div>
+<div class="sbox">
+<p class="slbl">Checkpoints · Zahl plus Datum</p>
+<div class="scp">
+<div><b>Ende Jan</b><p>20 Namen auf der Potenzialliste, 4 P1 gelaufen</p></div>
+<div><b>Ende Feb</b><p>2 PPs im Prozess, erster neuer VP</p></div>
+<div class="ziel"><b>31.03.</b><p>2 neue Direkte</p></div>
+</div>
+</div>
+</div>
+</div>
 <div class="timer mini" data-total="1200"></div>
-<aside>20 Minuten Einzelarbeit. Fokus-Leute, Datum und Lücken stehen schon vom Dienstag auf den Karten: Hier wird nichts neu aufgenommen, nur aus der Ist-Aufnahme ein Plan gemacht. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Für jeden Fokus-Direkten einzeln, auf Papier oder im Cockpit. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Controlling-Slot wirklich im Kalender, als Serie? Haben die Checkpoints ein Datum? Wer schnell fertig ist, plant den nächsten Direkten.</aside>
+<aside>20 Minuten Einzelarbeit. Rechts steht der Spickzettel aus dem Input: Agenda des Controlling-Slots und das Checkpoint-Beispiel, damit niemand zurückblättern muss. Der QR-Code öffnet eine Handy-Seite: Name eintragen, „Agenda kopieren“ tippen, oder Wochentag und Uhrzeit wählen und den Slot direkt als Serie in Google- oder Apple-Kalender legen, die Agenda steht dann im Termin. Dort gibt es auch die Checkpoint-Vorlage zum Kopieren. Die drei Fragen per Klick, der nächste Klick startet den Countdown. Referenten gehen rum und prüfen: Steht da eine Zahl? Ist der Slot wirklich als Serie im Kalender? Haben die Checkpoints ein Datum?</aside>
 </section>
 
 <section id="pitch1" class="dunkel sparring pitch">
@@ -337,6 +388,6 @@ section.titel h1{font-size:250px}
 <div id="ende" hidden><div class="ebox"><h2>Ende</h2><div class="ebtns"><a class="ebtn haupt" href="https://claude.ai/artifact/FeGjAKuWsG8yGc6qEozSnx" target="_self">↩ Zurück zur Agenda</a><button class="ebtn" id="eZurueck">← Letzte Folie</button><button class="ebtn" id="eVorn">Nochmal von vorn</button></div></div></div>
 <div id="notes" hidden></div>
 <div id="help" hidden><div><b>Weiter:</b> Klick, Leertaste, → oder Presenter-Taste<br><b>Zurück:</b> ←<br><b>P:</b> Countdown pausieren und fortsetzen<br><b>R:</b> laufenden Countdown neu starten<br><b>N:</b> Sprechernotizen ein und aus<br><b>S:</b> Referentenansicht (öffnet das Publikumsfenster für den Beamer)<br><b>F:</b> Vollbild<br><br>Folien mit Countdown: Der Klick startet ihn. Beim Phasenwechsel und am Ende kommt ein Ton.</div></div>
-<script src="engine.js?v=20261208g"></script>
+<script src="engine.js?v=20261209a"></script>
 </body>
 </html>
